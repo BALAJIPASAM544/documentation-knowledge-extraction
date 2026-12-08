@@ -1,0 +1,6424 @@
+{
+  "repository": "fast_api_simple_demo",
+  "root": "C:\\Users\\bpasam\\Documents\\LLM engineering track\\documentation-knowledge-extraction\\skill-tes\\fast_api_simple_demo",
+  "ignored_directories": [
+    ".git",
+    ".venv",
+    "__pycache__",
+    "build",
+    "dist",
+    "env",
+    "node_modules",
+    "venv",
+    "virtualenv"
+  ],
+  "file_count": 12,
+  "files": [
+    {
+      "path": "Cache/main.py",
+      "line_start": 1,
+      "line_end": 125,
+      "module_docstring": null,
+      "imports": [
+        {
+          "kind": "from_import",
+          "module": "fastapi",
+          "level": 0,
+          "names": [
+            "FastAPI"
+          ],
+          "aliases": {},
+          "line": 1
+        },
+        {
+          "kind": "from_import",
+          "module": "fastapi.responses",
+          "level": 0,
+          "names": [
+            "JSONResponse"
+          ],
+          "aliases": {},
+          "line": 2
+        },
+        {
+          "kind": "import",
+          "names": [
+            "asyncio"
+          ],
+          "aliases": {},
+          "line": 3
+        },
+        {
+          "kind": "import",
+          "names": [
+            "time"
+          ],
+          "aliases": {},
+          "line": 4
+        },
+        {
+          "kind": "from_import",
+          "module": "typing",
+          "level": 0,
+          "names": [
+            "Optional"
+          ],
+          "aliases": {},
+          "line": 5
+        },
+        {
+          "kind": "import",
+          "names": [
+            "json"
+          ],
+          "aliases": {},
+          "line": 6
+        },
+        {
+          "kind": "import",
+          "names": [
+            "uvicorn"
+          ],
+          "aliases": {},
+          "line": 124
+        }
+      ],
+      "classes": [
+        {
+          "name": "SimpleCache",
+          "kind": "class",
+          "line_start": 14,
+          "line_end": 36,
+          "decorators": [],
+          "docstring": null,
+          "base_classes": [],
+          "methods": [
+            {
+              "name": "__init__",
+              "kind": "method",
+              "arguments": {
+                "positional_only": [],
+                "positional_or_keyword": [
+                  {
+                    "name": "self",
+                    "annotation": null,
+                    "line": 15
+                  }
+                ],
+                "vararg": null,
+                "keyword_only": [],
+                "kwarg": null,
+                "positional_defaults": [],
+                "keyword_defaults": []
+              },
+              "return_annotation": null,
+              "line_start": 15,
+              "line_end": 16,
+              "decorators": [],
+              "docstring": null,
+              "nested_functions": [],
+              "nested_classes": []
+            },
+            {
+              "name": "get",
+              "kind": "method",
+              "arguments": {
+                "positional_only": [],
+                "positional_or_keyword": [
+                  {
+                    "name": "self",
+                    "annotation": null,
+                    "line": 18
+                  },
+                  {
+                    "name": "key",
+                    "annotation": "str",
+                    "line": 18
+                  }
+                ],
+                "vararg": null,
+                "keyword_only": [],
+                "kwarg": null,
+                "positional_defaults": [],
+                "keyword_defaults": []
+              },
+              "return_annotation": "Optional[dict]",
+              "line_start": 18,
+              "line_end": 26,
+              "decorators": [],
+              "docstring": null,
+              "nested_functions": [],
+              "nested_classes": []
+            },
+            {
+              "name": "set",
+              "kind": "method",
+              "arguments": {
+                "positional_only": [],
+                "positional_or_keyword": [
+                  {
+                    "name": "self",
+                    "annotation": null,
+                    "line": 28
+                  },
+                  {
+                    "name": "key",
+                    "annotation": "str",
+                    "line": 28
+                  },
+                  {
+                    "name": "value",
+                    "annotation": "dict",
+                    "line": 28
+                  }
+                ],
+                "vararg": null,
+                "keyword_only": [],
+                "kwarg": null,
+                "positional_defaults": [],
+                "keyword_defaults": []
+              },
+              "return_annotation": null,
+              "line_start": 28,
+              "line_end": 29,
+              "decorators": [],
+              "docstring": null,
+              "nested_functions": [],
+              "nested_classes": []
+            },
+            {
+              "name": "delete",
+              "kind": "method",
+              "arguments": {
+                "positional_only": [],
+                "positional_or_keyword": [
+                  {
+                    "name": "self",
+                    "annotation": null,
+                    "line": 31
+                  },
+                  {
+                    "name": "key",
+                    "annotation": "str",
+                    "line": 31
+                  }
+                ],
+                "vararg": null,
+                "keyword_only": [],
+                "kwarg": null,
+                "positional_defaults": [],
+                "keyword_defaults": []
+              },
+              "return_annotation": null,
+              "line_start": 31,
+              "line_end": 33,
+              "decorators": [],
+              "docstring": null,
+              "nested_functions": [],
+              "nested_classes": []
+            },
+            {
+              "name": "clear",
+              "kind": "method",
+              "arguments": {
+                "positional_only": [],
+                "positional_or_keyword": [
+                  {
+                    "name": "self",
+                    "annotation": null,
+                    "line": 35
+                  }
+                ],
+                "vararg": null,
+                "keyword_only": [],
+                "kwarg": null,
+                "positional_defaults": [],
+                "keyword_defaults": []
+              },
+              "return_annotation": null,
+              "line_start": 35,
+              "line_end": 36,
+              "decorators": [],
+              "docstring": null,
+              "nested_functions": [],
+              "nested_classes": []
+            }
+          ],
+          "nested_classes": []
+        }
+      ],
+      "functions": [
+        {
+          "name": "slow_database_operation",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "user_id",
+                "annotation": "int",
+                "line": 42
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 42,
+          "line_end": 50,
+          "decorators": [],
+          "docstring": "Simulate a slow database query",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "root",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 53,
+          "line_end": 54,
+          "decorators": [
+            "app.get('/')"
+          ],
+          "docstring": null,
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "get_user_cached",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "user_id",
+                "annotation": "int",
+                "line": 57
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 57,
+          "line_end": 83,
+          "decorators": [
+            "app.get('/users/{user_id}')"
+          ],
+          "docstring": "Get user with caching - first request slow, subsequent requests fast",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "get_user_no_cache",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "user_id",
+                "annotation": "int",
+                "line": 86
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 86,
+          "line_end": 96,
+          "decorators": [
+            "app.get('/users/{user_id}/no-cache')"
+          ],
+          "docstring": "Get user without caching - always slow",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "invalidate_user_cache",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "user_id",
+                "annotation": "int",
+                "line": 99
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 99,
+          "line_end": 103,
+          "decorators": [
+            "app.delete('/cache/users/{user_id}')"
+          ],
+          "docstring": "Invalidate cache for specific user",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "clear_all_cache",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 106,
+          "line_end": 109,
+          "decorators": [
+            "app.delete('/cache/clear')"
+          ],
+          "docstring": "Clear all cache",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "cache_stats",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 112,
+          "line_end": 121,
+          "decorators": [
+            "app.get('/cache/stats')"
+          ],
+          "docstring": "Get cache statistics",
+          "nested_functions": [],
+          "nested_classes": []
+        }
+      ]
+    },
+    {
+      "path": "ChatApp_with_websocket/main.py",
+      "line_start": 1,
+      "line_end": 373,
+      "module_docstring": null,
+      "imports": [
+        {
+          "kind": "from_import",
+          "module": "fastapi",
+          "level": 0,
+          "names": [
+            "FastAPI",
+            "WebSocket",
+            "WebSocketDisconnect"
+          ],
+          "aliases": {},
+          "line": 1
+        },
+        {
+          "kind": "from_import",
+          "module": "fastapi.responses",
+          "level": 0,
+          "names": [
+            "HTMLResponse"
+          ],
+          "aliases": {},
+          "line": 2
+        },
+        {
+          "kind": "from_import",
+          "module": "fastapi.staticfiles",
+          "level": 0,
+          "names": [
+            "StaticFiles"
+          ],
+          "aliases": {},
+          "line": 3
+        },
+        {
+          "kind": "import",
+          "names": [
+            "json"
+          ],
+          "aliases": {},
+          "line": 4
+        },
+        {
+          "kind": "from_import",
+          "module": "datetime",
+          "level": 0,
+          "names": [
+            "datetime"
+          ],
+          "aliases": {},
+          "line": 5
+        },
+        {
+          "kind": "from_import",
+          "module": "typing",
+          "level": 0,
+          "names": [
+            "List",
+            "Dict"
+          ],
+          "aliases": {},
+          "line": 6
+        },
+        {
+          "kind": "import",
+          "names": [
+            "uvicorn"
+          ],
+          "aliases": {},
+          "line": 372
+        }
+      ],
+      "classes": [
+        {
+          "name": "ConnectionManager",
+          "kind": "class",
+          "line_start": 10,
+          "line_end": 69,
+          "decorators": [],
+          "docstring": null,
+          "base_classes": [],
+          "methods": [
+            {
+              "name": "__init__",
+              "kind": "method",
+              "arguments": {
+                "positional_only": [],
+                "positional_or_keyword": [
+                  {
+                    "name": "self",
+                    "annotation": null,
+                    "line": 11
+                  }
+                ],
+                "vararg": null,
+                "keyword_only": [],
+                "kwarg": null,
+                "positional_defaults": [],
+                "keyword_defaults": []
+              },
+              "return_annotation": null,
+              "line_start": 11,
+              "line_end": 14,
+              "decorators": [],
+              "docstring": null,
+              "nested_functions": [],
+              "nested_classes": []
+            },
+            {
+              "name": "connect",
+              "kind": "async_method",
+              "arguments": {
+                "positional_only": [],
+                "positional_or_keyword": [
+                  {
+                    "name": "self",
+                    "annotation": null,
+                    "line": 16
+                  },
+                  {
+                    "name": "websocket",
+                    "annotation": "WebSocket",
+                    "line": 16
+                  },
+                  {
+                    "name": "username",
+                    "annotation": "str",
+                    "line": 16
+                  }
+                ],
+                "vararg": null,
+                "keyword_only": [],
+                "kwarg": null,
+                "positional_defaults": [],
+                "keyword_defaults": []
+              },
+              "return_annotation": null,
+              "line_start": 16,
+              "line_end": 37,
+              "decorators": [],
+              "docstring": null,
+              "nested_functions": [],
+              "nested_classes": []
+            },
+            {
+              "name": "disconnect",
+              "kind": "method",
+              "arguments": {
+                "positional_only": [],
+                "positional_or_keyword": [
+                  {
+                    "name": "self",
+                    "annotation": null,
+                    "line": 39
+                  },
+                  {
+                    "name": "websocket",
+                    "annotation": "WebSocket",
+                    "line": 39
+                  }
+                ],
+                "vararg": null,
+                "keyword_only": [],
+                "kwarg": null,
+                "positional_defaults": [],
+                "keyword_defaults": []
+              },
+              "return_annotation": null,
+              "line_start": 39,
+              "line_end": 44,
+              "decorators": [],
+              "docstring": null,
+              "nested_functions": [],
+              "nested_classes": []
+            },
+            {
+              "name": "send_personal_message",
+              "kind": "async_method",
+              "arguments": {
+                "positional_only": [],
+                "positional_or_keyword": [
+                  {
+                    "name": "self",
+                    "annotation": null,
+                    "line": 46
+                  },
+                  {
+                    "name": "message",
+                    "annotation": "str",
+                    "line": 46
+                  },
+                  {
+                    "name": "websocket",
+                    "annotation": "WebSocket",
+                    "line": 46
+                  }
+                ],
+                "vararg": null,
+                "keyword_only": [],
+                "kwarg": null,
+                "positional_defaults": [],
+                "keyword_defaults": []
+              },
+              "return_annotation": null,
+              "line_start": 46,
+              "line_end": 47,
+              "decorators": [],
+              "docstring": null,
+              "nested_functions": [],
+              "nested_classes": []
+            },
+            {
+              "name": "broadcast",
+              "kind": "async_method",
+              "arguments": {
+                "positional_only": [],
+                "positional_or_keyword": [
+                  {
+                    "name": "self",
+                    "annotation": null,
+                    "line": 49
+                  },
+                  {
+                    "name": "message",
+                    "annotation": "str",
+                    "line": 49
+                  },
+                  {
+                    "name": "exclude",
+                    "annotation": "WebSocket",
+                    "line": 49
+                  }
+                ],
+                "vararg": null,
+                "keyword_only": [],
+                "kwarg": null,
+                "positional_defaults": [
+                  "None"
+                ],
+                "keyword_defaults": []
+              },
+              "return_annotation": null,
+              "line_start": 49,
+              "line_end": 60,
+              "decorators": [],
+              "docstring": null,
+              "nested_functions": [],
+              "nested_classes": []
+            },
+            {
+              "name": "get_online_users",
+              "kind": "method",
+              "arguments": {
+                "positional_only": [],
+                "positional_or_keyword": [
+                  {
+                    "name": "self",
+                    "annotation": null,
+                    "line": 62
+                  }
+                ],
+                "vararg": null,
+                "keyword_only": [],
+                "kwarg": null,
+                "positional_defaults": [],
+                "keyword_defaults": []
+              },
+              "return_annotation": "List[str]",
+              "line_start": 62,
+              "line_end": 63,
+              "decorators": [],
+              "docstring": null,
+              "nested_functions": [],
+              "nested_classes": []
+            },
+            {
+              "name": "add_to_history",
+              "kind": "method",
+              "arguments": {
+                "positional_only": [],
+                "positional_or_keyword": [
+                  {
+                    "name": "self",
+                    "annotation": null,
+                    "line": 65
+                  },
+                  {
+                    "name": "message_data",
+                    "annotation": "dict",
+                    "line": 65
+                  }
+                ],
+                "vararg": null,
+                "keyword_only": [],
+                "kwarg": null,
+                "positional_defaults": [],
+                "keyword_defaults": []
+              },
+              "return_annotation": null,
+              "line_start": 65,
+              "line_end": 69,
+              "decorators": [],
+              "docstring": null,
+              "nested_functions": [],
+              "nested_classes": []
+            }
+          ],
+          "nested_classes": []
+        }
+      ],
+      "functions": [
+        {
+          "name": "get",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 74,
+          "line_end": 75,
+          "decorators": [
+            "app.get('/')"
+          ],
+          "docstring": null,
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "websocket_endpoint",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "websocket",
+                "annotation": "WebSocket",
+                "line": 78
+              },
+              {
+                "name": "username",
+                "annotation": "str",
+                "line": 78
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 78,
+          "line_end": 121,
+          "decorators": [
+            "app.websocket('/ws/{username}')"
+          ],
+          "docstring": null,
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "get_online_users",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 124,
+          "line_end": 129,
+          "decorators": [
+            "app.get('/users')"
+          ],
+          "docstring": "Get list of online users",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "get_chat_history",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 132,
+          "line_end": 137,
+          "decorators": [
+            "app.get('/history')"
+          ],
+          "docstring": "Get chat history",
+          "nested_functions": [],
+          "nested_classes": []
+        }
+      ]
+    },
+    {
+      "path": "CRUD_operation_with_db/main.py",
+      "line_start": 1,
+      "line_end": 247,
+      "module_docstring": null,
+      "imports": [
+        {
+          "kind": "from_import",
+          "module": "fastapi",
+          "level": 0,
+          "names": [
+            "FastAPI",
+            "HTTPException",
+            "Depends"
+          ],
+          "aliases": {},
+          "line": 1
+        },
+        {
+          "kind": "from_import",
+          "module": "sqlalchemy",
+          "level": 0,
+          "names": [
+            "Column",
+            "Integer",
+            "String",
+            "Float",
+            "Boolean",
+            "DateTime",
+            "create_engine"
+          ],
+          "aliases": {},
+          "line": 2
+        },
+        {
+          "kind": "from_import",
+          "module": "sqlalchemy.ext.declarative",
+          "level": 0,
+          "names": [
+            "declarative_base"
+          ],
+          "aliases": {},
+          "line": 3
+        },
+        {
+          "kind": "from_import",
+          "module": "sqlalchemy.orm",
+          "level": 0,
+          "names": [
+            "sessionmaker",
+            "Session"
+          ],
+          "aliases": {},
+          "line": 4
+        },
+        {
+          "kind": "from_import",
+          "module": "pydantic",
+          "level": 0,
+          "names": [
+            "BaseModel"
+          ],
+          "aliases": {},
+          "line": 5
+        },
+        {
+          "kind": "from_import",
+          "module": "datetime",
+          "level": 0,
+          "names": [
+            "datetime"
+          ],
+          "aliases": {},
+          "line": 6
+        },
+        {
+          "kind": "from_import",
+          "module": "typing",
+          "level": 0,
+          "names": [
+            "List",
+            "Optional"
+          ],
+          "aliases": {},
+          "line": 7
+        },
+        {
+          "kind": "import",
+          "names": [
+            "os"
+          ],
+          "aliases": {},
+          "line": 8
+        },
+        {
+          "kind": "import",
+          "names": [
+            "uvicorn"
+          ],
+          "aliases": {},
+          "line": 246
+        }
+      ],
+      "classes": [
+        {
+          "name": "Product",
+          "kind": "class",
+          "line_start": 19,
+          "line_end": 30,
+          "decorators": [],
+          "docstring": null,
+          "base_classes": [
+            "Base"
+          ],
+          "methods": [],
+          "nested_classes": []
+        },
+        {
+          "name": "ProductBase",
+          "kind": "class",
+          "line_start": 36,
+          "line_end": 42,
+          "decorators": [],
+          "docstring": null,
+          "base_classes": [
+            "BaseModel"
+          ],
+          "methods": [],
+          "nested_classes": []
+        },
+        {
+          "name": "ProductCreate",
+          "kind": "class",
+          "line_start": 44,
+          "line_end": 45,
+          "decorators": [],
+          "docstring": null,
+          "base_classes": [
+            "ProductBase"
+          ],
+          "methods": [],
+          "nested_classes": []
+        },
+        {
+          "name": "ProductUpdate",
+          "kind": "class",
+          "line_start": 47,
+          "line_end": 53,
+          "decorators": [],
+          "docstring": null,
+          "base_classes": [
+            "BaseModel"
+          ],
+          "methods": [],
+          "nested_classes": []
+        },
+        {
+          "name": "ProductResponse",
+          "kind": "class",
+          "line_start": 55,
+          "line_end": 61,
+          "decorators": [],
+          "docstring": null,
+          "base_classes": [
+            "ProductBase"
+          ],
+          "methods": [],
+          "nested_classes": [
+            {
+              "name": "Config",
+              "kind": "class",
+              "line_start": 60,
+              "line_end": 61,
+              "decorators": [],
+              "docstring": null,
+              "base_classes": [],
+              "methods": [],
+              "nested_classes": []
+            }
+          ]
+        }
+      ],
+      "functions": [
+        {
+          "name": "get_db",
+          "kind": "function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 67,
+          "line_end": 72,
+          "decorators": [],
+          "docstring": null,
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "create_product",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "product",
+                "annotation": "ProductCreate",
+                "line": 76
+              },
+              {
+                "name": "db",
+                "annotation": "Session",
+                "line": 76
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [
+              "Depends(get_db)"
+            ],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 76,
+          "line_end": 82,
+          "decorators": [
+            "app.post('/products/', response_model=ProductResponse)"
+          ],
+          "docstring": "Create a new product",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "read_products",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "skip",
+                "annotation": "int",
+                "line": 86
+              },
+              {
+                "name": "limit",
+                "annotation": "int",
+                "line": 87
+              },
+              {
+                "name": "category",
+                "annotation": "Optional[str]",
+                "line": 88
+              },
+              {
+                "name": "available_only",
+                "annotation": "bool",
+                "line": 89
+              },
+              {
+                "name": "db",
+                "annotation": "Session",
+                "line": 90
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [
+              "0",
+              "100",
+              "None",
+              "False",
+              "Depends(get_db)"
+            ],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 85,
+          "line_end": 102,
+          "decorators": [
+            "app.get('/products/', response_model=List[ProductResponse])"
+          ],
+          "docstring": "Get all products with optional filtering",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "read_product",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "product_id",
+                "annotation": "int",
+                "line": 105
+              },
+              {
+                "name": "db",
+                "annotation": "Session",
+                "line": 105
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [
+              "Depends(get_db)"
+            ],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 105,
+          "line_end": 110,
+          "decorators": [
+            "app.get('/products/{product_id}', response_model=ProductResponse)"
+          ],
+          "docstring": "Get a specific product by ID",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "update_product",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "product_id",
+                "annotation": "int",
+                "line": 114
+              },
+              {
+                "name": "product_update",
+                "annotation": "ProductUpdate",
+                "line": 115
+              },
+              {
+                "name": "db",
+                "annotation": "Session",
+                "line": 116
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [
+              "Depends(get_db)"
+            ],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 113,
+          "line_end": 130,
+          "decorators": [
+            "app.put('/products/{product_id}', response_model=ProductResponse)"
+          ],
+          "docstring": "Update a specific product",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "delete_product",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "product_id",
+                "annotation": "int",
+                "line": 133
+              },
+              {
+                "name": "db",
+                "annotation": "Session",
+                "line": 133
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [
+              "Depends(get_db)"
+            ],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 133,
+          "line_end": 141,
+          "decorators": [
+            "app.delete('/products/{product_id}')"
+          ],
+          "docstring": "Delete a specific product",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "search_products",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "query",
+                "annotation": "str",
+                "line": 144
+              },
+              {
+                "name": "db",
+                "annotation": "Session",
+                "line": 144
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [
+              "Depends(get_db)"
+            ],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 144,
+          "line_end": 150,
+          "decorators": [
+            "app.get('/products/search/{query}')"
+          ],
+          "docstring": "Search products by name or description",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "get_categories",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "db",
+                "annotation": "Session",
+                "line": 153
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [
+              "Depends(get_db)"
+            ],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 153,
+          "line_end": 156,
+          "decorators": [
+            "app.get('/categories/')"
+          ],
+          "docstring": "Get all unique categories",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "get_stats",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "db",
+                "annotation": "Session",
+                "line": 159
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [
+              "Depends(get_db)"
+            ],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 159,
+          "line_end": 172,
+          "decorators": [
+            "app.get('/stats/')"
+          ],
+          "docstring": "Get database statistics",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "seed_database",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "db",
+                "annotation": "Session",
+                "line": 175
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [
+              "Depends(get_db)"
+            ],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 175,
+          "line_end": 226,
+          "decorators": [
+            "app.post('/seed-data/')"
+          ],
+          "docstring": "Seed database with sample data",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "root",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 229,
+          "line_end": 243,
+          "decorators": [
+            "app.get('/')"
+          ],
+          "docstring": null,
+          "nested_functions": [],
+          "nested_classes": []
+        }
+      ]
+    },
+    {
+      "path": "Handle_CRUD_with_JWT/main.py",
+      "line_start": 1,
+      "line_end": 378,
+      "module_docstring": null,
+      "imports": [
+        {
+          "kind": "from_import",
+          "module": "fastapi",
+          "level": 0,
+          "names": [
+            "FastAPI",
+            "HTTPException",
+            "Depends",
+            "status"
+          ],
+          "aliases": {},
+          "line": 1
+        },
+        {
+          "kind": "from_import",
+          "module": "fastapi.security",
+          "level": 0,
+          "names": [
+            "HTTPBearer",
+            "HTTPAuthorizationCredentials"
+          ],
+          "aliases": {},
+          "line": 2
+        },
+        {
+          "kind": "from_import",
+          "module": "sqlalchemy",
+          "level": 0,
+          "names": [
+            "Column",
+            "Integer",
+            "String",
+            "DateTime",
+            "Boolean",
+            "create_engine"
+          ],
+          "aliases": {},
+          "line": 3
+        },
+        {
+          "kind": "from_import",
+          "module": "sqlalchemy.ext.declarative",
+          "level": 0,
+          "names": [
+            "declarative_base"
+          ],
+          "aliases": {},
+          "line": 4
+        },
+        {
+          "kind": "from_import",
+          "module": "sqlalchemy.orm",
+          "level": 0,
+          "names": [
+            "sessionmaker",
+            "Session"
+          ],
+          "aliases": {},
+          "line": 5
+        },
+        {
+          "kind": "from_import",
+          "module": "pydantic",
+          "level": 0,
+          "names": [
+            "BaseModel",
+            "EmailStr"
+          ],
+          "aliases": {},
+          "line": 6
+        },
+        {
+          "kind": "from_import",
+          "module": "passlib.context",
+          "level": 0,
+          "names": [
+            "CryptContext"
+          ],
+          "aliases": {},
+          "line": 7
+        },
+        {
+          "kind": "from_import",
+          "module": "jose",
+          "level": 0,
+          "names": [
+            "JWTError",
+            "jwt"
+          ],
+          "aliases": {},
+          "line": 8
+        },
+        {
+          "kind": "from_import",
+          "module": "datetime",
+          "level": 0,
+          "names": [
+            "datetime",
+            "timedelta"
+          ],
+          "aliases": {},
+          "line": 9
+        },
+        {
+          "kind": "from_import",
+          "module": "typing",
+          "level": 0,
+          "names": [
+            "Optional",
+            "List"
+          ],
+          "aliases": {},
+          "line": 10
+        },
+        {
+          "kind": "import",
+          "names": [
+            "os"
+          ],
+          "aliases": {},
+          "line": 11
+        },
+        {
+          "kind": "import",
+          "names": [
+            "uvicorn"
+          ],
+          "aliases": {},
+          "line": 377
+        }
+      ],
+      "classes": [
+        {
+          "name": "User",
+          "kind": "class",
+          "line_start": 29,
+          "line_end": 38,
+          "decorators": [],
+          "docstring": null,
+          "base_classes": [
+            "Base"
+          ],
+          "methods": [],
+          "nested_classes": []
+        },
+        {
+          "name": "Post",
+          "kind": "class",
+          "line_start": 40,
+          "line_end": 47,
+          "decorators": [],
+          "docstring": null,
+          "base_classes": [
+            "Base"
+          ],
+          "methods": [],
+          "nested_classes": []
+        },
+        {
+          "name": "UserCreate",
+          "kind": "class",
+          "line_start": 52,
+          "line_end": 55,
+          "decorators": [],
+          "docstring": null,
+          "base_classes": [
+            "BaseModel"
+          ],
+          "methods": [],
+          "nested_classes": []
+        },
+        {
+          "name": "UserResponse",
+          "kind": "class",
+          "line_start": 57,
+          "line_end": 66,
+          "decorators": [],
+          "docstring": null,
+          "base_classes": [
+            "BaseModel"
+          ],
+          "methods": [],
+          "nested_classes": [
+            {
+              "name": "Config",
+              "kind": "class",
+              "line_start": 65,
+              "line_end": 66,
+              "decorators": [],
+              "docstring": null,
+              "base_classes": [],
+              "methods": [],
+              "nested_classes": []
+            }
+          ]
+        },
+        {
+          "name": "Token",
+          "kind": "class",
+          "line_start": 68,
+          "line_end": 71,
+          "decorators": [],
+          "docstring": null,
+          "base_classes": [
+            "BaseModel"
+          ],
+          "methods": [],
+          "nested_classes": []
+        },
+        {
+          "name": "UserLogin",
+          "kind": "class",
+          "line_start": 73,
+          "line_end": 75,
+          "decorators": [],
+          "docstring": null,
+          "base_classes": [
+            "BaseModel"
+          ],
+          "methods": [],
+          "nested_classes": []
+        },
+        {
+          "name": "PostCreate",
+          "kind": "class",
+          "line_start": 77,
+          "line_end": 79,
+          "decorators": [],
+          "docstring": null,
+          "base_classes": [
+            "BaseModel"
+          ],
+          "methods": [],
+          "nested_classes": []
+        },
+        {
+          "name": "PostResponse",
+          "kind": "class",
+          "line_start": 81,
+          "line_end": 89,
+          "decorators": [],
+          "docstring": null,
+          "base_classes": [
+            "BaseModel"
+          ],
+          "methods": [],
+          "nested_classes": [
+            {
+              "name": "Config",
+              "kind": "class",
+              "line_start": 88,
+              "line_end": 89,
+              "decorators": [],
+              "docstring": null,
+              "base_classes": [],
+              "methods": [],
+              "nested_classes": []
+            }
+          ]
+        }
+      ],
+      "functions": [
+        {
+          "name": "get_db",
+          "kind": "function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 95,
+          "line_end": 100,
+          "decorators": [],
+          "docstring": null,
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "verify_password",
+          "kind": "function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "plain_password",
+                "annotation": null,
+                "line": 103
+              },
+              {
+                "name": "hashed_password",
+                "annotation": null,
+                "line": 103
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 103,
+          "line_end": 104,
+          "decorators": [],
+          "docstring": null,
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "get_password_hash",
+          "kind": "function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "password",
+                "annotation": null,
+                "line": 106
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 106,
+          "line_end": 107,
+          "decorators": [],
+          "docstring": null,
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "create_access_token",
+          "kind": "function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "data",
+                "annotation": "dict",
+                "line": 109
+              },
+              {
+                "name": "expires_delta",
+                "annotation": "Optional[timedelta]",
+                "line": 109
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [
+              "None"
+            ],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 109,
+          "line_end": 117,
+          "decorators": [],
+          "docstring": null,
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "get_user_by_username",
+          "kind": "function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "db",
+                "annotation": "Session",
+                "line": 119
+              },
+              {
+                "name": "username",
+                "annotation": "str",
+                "line": 119
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 119,
+          "line_end": 120,
+          "decorators": [],
+          "docstring": null,
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "get_user_by_email",
+          "kind": "function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "db",
+                "annotation": "Session",
+                "line": 122
+              },
+              {
+                "name": "email",
+                "annotation": "str",
+                "line": 122
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 122,
+          "line_end": 123,
+          "decorators": [],
+          "docstring": null,
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "authenticate_user",
+          "kind": "function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "db",
+                "annotation": "Session",
+                "line": 125
+              },
+              {
+                "name": "username",
+                "annotation": "str",
+                "line": 125
+              },
+              {
+                "name": "password",
+                "annotation": "str",
+                "line": 125
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 125,
+          "line_end": 129,
+          "decorators": [],
+          "docstring": null,
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "get_current_user",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "credentials",
+                "annotation": "HTTPAuthorizationCredentials",
+                "line": 132
+              },
+              {
+                "name": "db",
+                "annotation": "Session",
+                "line": 133
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [
+              "Depends(security)",
+              "Depends(get_db)"
+            ],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 131,
+          "line_end": 153,
+          "decorators": [],
+          "docstring": null,
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "get_current_active_user",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "current_user",
+                "annotation": "User",
+                "line": 155
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [
+              "Depends(get_current_user)"
+            ],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 155,
+          "line_end": 158,
+          "decorators": [],
+          "docstring": null,
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "get_admin_user",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "current_user",
+                "annotation": "User",
+                "line": 160
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [
+              "Depends(get_current_active_user)"
+            ],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 160,
+          "line_end": 166,
+          "decorators": [],
+          "docstring": null,
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "register",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "user",
+                "annotation": "UserCreate",
+                "line": 170
+              },
+              {
+                "name": "db",
+                "annotation": "Session",
+                "line": 170
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [
+              "Depends(get_db)"
+            ],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 170,
+          "line_end": 195,
+          "decorators": [
+            "app.post('/register', response_model=UserResponse)"
+          ],
+          "docstring": "Register a new user",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "login",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "user_credentials",
+                "annotation": "UserLogin",
+                "line": 198
+              },
+              {
+                "name": "db",
+                "annotation": "Session",
+                "line": 198
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [
+              "Depends(get_db)"
+            ],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 198,
+          "line_end": 217,
+          "decorators": [
+            "app.post('/login', response_model=Token)"
+          ],
+          "docstring": "Login and get access token",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "read_users_me",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "current_user",
+                "annotation": "User",
+                "line": 221
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [
+              "Depends(get_current_active_user)"
+            ],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 221,
+          "line_end": 223,
+          "decorators": [
+            "app.get('/me', response_model=UserResponse)"
+          ],
+          "docstring": "Get current user info",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "read_all_users",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "admin_user",
+                "annotation": "User",
+                "line": 227
+              },
+              {
+                "name": "db",
+                "annotation": "Session",
+                "line": 228
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [
+              "Depends(get_admin_user)",
+              "Depends(get_db)"
+            ],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 226,
+          "line_end": 232,
+          "decorators": [
+            "app.get('/users', response_model=List[UserResponse])"
+          ],
+          "docstring": "Get all users (admin only)",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "delete_user",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "user_id",
+                "annotation": "int",
+                "line": 236
+              },
+              {
+                "name": "admin_user",
+                "annotation": "User",
+                "line": 237
+              },
+              {
+                "name": "db",
+                "annotation": "Session",
+                "line": 238
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [
+              "Depends(get_admin_user)",
+              "Depends(get_db)"
+            ],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 235,
+          "line_end": 247,
+          "decorators": [
+            "app.delete('/users/{user_id}')"
+          ],
+          "docstring": "Delete a user (admin only)",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "create_post",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "post",
+                "annotation": "PostCreate",
+                "line": 252
+              },
+              {
+                "name": "current_user",
+                "annotation": "User",
+                "line": 253
+              },
+              {
+                "name": "db",
+                "annotation": "Session",
+                "line": 254
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [
+              "Depends(get_current_active_user)",
+              "Depends(get_db)"
+            ],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 251,
+          "line_end": 261,
+          "decorators": [
+            "app.post('/posts', response_model=PostResponse)"
+          ],
+          "docstring": "Create a new post (authenticated users)",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "read_posts",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "db",
+                "annotation": "Session",
+                "line": 264
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [
+              "Depends(get_db)"
+            ],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 264,
+          "line_end": 267,
+          "decorators": [
+            "app.get('/posts', response_model=List[PostResponse])"
+          ],
+          "docstring": "Get all posts (public)",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "read_post",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "post_id",
+                "annotation": "int",
+                "line": 270
+              },
+              {
+                "name": "db",
+                "annotation": "Session",
+                "line": 270
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [
+              "Depends(get_db)"
+            ],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 270,
+          "line_end": 275,
+          "decorators": [
+            "app.get('/posts/{post_id}', response_model=PostResponse)"
+          ],
+          "docstring": "Get a specific post (public)",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "update_post",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "post_id",
+                "annotation": "int",
+                "line": 279
+              },
+              {
+                "name": "post_update",
+                "annotation": "PostCreate",
+                "line": 280
+              },
+              {
+                "name": "current_user",
+                "annotation": "User",
+                "line": 281
+              },
+              {
+                "name": "db",
+                "annotation": "Session",
+                "line": 282
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [
+              "Depends(get_current_active_user)",
+              "Depends(get_db)"
+            ],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 278,
+          "line_end": 300,
+          "decorators": [
+            "app.put('/posts/{post_id}', response_model=PostResponse)"
+          ],
+          "docstring": "Update a post (only by author or admin)",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "delete_post",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "post_id",
+                "annotation": "int",
+                "line": 304
+              },
+              {
+                "name": "current_user",
+                "annotation": "User",
+                "line": 305
+              },
+              {
+                "name": "db",
+                "annotation": "Session",
+                "line": 306
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [
+              "Depends(get_current_active_user)",
+              "Depends(get_db)"
+            ],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 303,
+          "line_end": 322,
+          "decorators": [
+            "app.delete('/posts/{post_id}')"
+          ],
+          "docstring": "Delete a post (only by author or admin)",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "read_my_posts",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "current_user",
+                "annotation": "User",
+                "line": 326
+              },
+              {
+                "name": "db",
+                "annotation": "Session",
+                "line": 327
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [
+              "Depends(get_current_active_user)",
+              "Depends(get_db)"
+            ],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 325,
+          "line_end": 331,
+          "decorators": [
+            "app.get('/my-posts', response_model=List[PostResponse])"
+          ],
+          "docstring": "Get current user's posts",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "create_admin",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "db",
+                "annotation": "Session",
+                "line": 335
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [
+              "Depends(get_db)"
+            ],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 335,
+          "line_end": 349,
+          "decorators": [
+            "app.post('/create-admin')"
+          ],
+          "docstring": "Create admin user for testing",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "root",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 352,
+          "line_end": 374,
+          "decorators": [
+            "app.get('/')"
+          ],
+          "docstring": null,
+          "nested_functions": [],
+          "nested_classes": []
+        }
+      ]
+    },
+    {
+      "path": "main.py",
+      "line_start": 1,
+      "line_end": 114,
+      "module_docstring": null,
+      "imports": [
+        {
+          "kind": "from_import",
+          "module": "fastapi",
+          "level": 0,
+          "names": [
+            "FastAPI"
+          ],
+          "aliases": {},
+          "line": 1
+        },
+        {
+          "kind": "from_import",
+          "module": "pydantic",
+          "level": 0,
+          "names": [
+            "BaseModel"
+          ],
+          "aliases": {},
+          "line": 2
+        },
+        {
+          "kind": "from_import",
+          "module": "typing",
+          "level": 0,
+          "names": [
+            "Optional"
+          ],
+          "aliases": {},
+          "line": 3
+        },
+        {
+          "kind": "import",
+          "names": [
+            "uvicorn"
+          ],
+          "aliases": {},
+          "line": 113
+        }
+      ],
+      "classes": [
+        {
+          "name": "Item",
+          "kind": "class",
+          "line_start": 9,
+          "line_end": 13,
+          "decorators": [],
+          "docstring": null,
+          "base_classes": [
+            "BaseModel"
+          ],
+          "methods": [],
+          "nested_classes": []
+        },
+        {
+          "name": "User",
+          "kind": "class",
+          "line_start": 15,
+          "line_end": 18,
+          "decorators": [],
+          "docstring": null,
+          "base_classes": [
+            "BaseModel"
+          ],
+          "methods": [],
+          "nested_classes": []
+        }
+      ],
+      "functions": [
+        {
+          "name": "root",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 52,
+          "line_end": 54,
+          "decorators": [
+            "app.get('/')"
+          ],
+          "docstring": "Welcome endpoint",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "get_items",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 58,
+          "line_end": 60,
+          "decorators": [
+            "app.get('/items')"
+          ],
+          "docstring": "Get all items",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "get_item",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "item_id",
+                "annotation": "int",
+                "line": 64
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 64,
+          "line_end": 68,
+          "decorators": [
+            "app.get('/items/{item_id}')"
+          ],
+          "docstring": "Get a specific item by ID",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "get_users",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "skip",
+                "annotation": "int",
+                "line": 72
+              },
+              {
+                "name": "limit",
+                "annotation": "int",
+                "line": 72
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [
+              "0",
+              "10"
+            ],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 72,
+          "line_end": 74,
+          "decorators": [
+            "app.get('/users')"
+          ],
+          "docstring": "Get users with pagination",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "create_item",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "item",
+                "annotation": "Item",
+                "line": 78
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 78,
+          "line_end": 84,
+          "decorators": [
+            "app.post('/items')"
+          ],
+          "docstring": "Create a new item",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "update_item",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "item_id",
+                "annotation": "int",
+                "line": 88
+              },
+              {
+                "name": "item",
+                "annotation": "Item",
+                "line": 88
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 88,
+          "line_end": 95,
+          "decorators": [
+            "app.put('/items/{item_id}')"
+          ],
+          "docstring": "Update an existing item",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "delete_item",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "item_id",
+                "annotation": "int",
+                "line": 99
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 99,
+          "line_end": 104,
+          "decorators": [
+            "app.delete('/items/{item_id}')"
+          ],
+          "docstring": "Delete an item",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "health_check",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 108,
+          "line_end": 110,
+          "decorators": [
+            "app.get('/health')"
+          ],
+          "docstring": "Health check endpoint",
+          "nested_functions": [],
+          "nested_classes": []
+        }
+      ]
+    },
+    {
+      "path": "middleware/main.py",
+      "line_start": 1,
+      "line_end": 293,
+      "module_docstring": null,
+      "imports": [
+        {
+          "kind": "from_import",
+          "module": "fastapi",
+          "level": 0,
+          "names": [
+            "FastAPI",
+            "Request",
+            "Response",
+            "HTTPException",
+            "status"
+          ],
+          "aliases": {},
+          "line": 1
+        },
+        {
+          "kind": "from_import",
+          "module": "fastapi.middleware.base",
+          "level": 0,
+          "names": [
+            "BaseHTTPMiddleware"
+          ],
+          "aliases": {},
+          "line": 2
+        },
+        {
+          "kind": "from_import",
+          "module": "fastapi.middleware.cors",
+          "level": 0,
+          "names": [
+            "CORSMiddleware"
+          ],
+          "aliases": {},
+          "line": 3
+        },
+        {
+          "kind": "from_import",
+          "module": "fastapi.middleware.gzip",
+          "level": 0,
+          "names": [
+            "GZipMiddleware"
+          ],
+          "aliases": {},
+          "line": 4
+        },
+        {
+          "kind": "from_import",
+          "module": "fastapi.responses",
+          "level": 0,
+          "names": [
+            "JSONResponse"
+          ],
+          "aliases": {},
+          "line": 5
+        },
+        {
+          "kind": "import",
+          "names": [
+            "time"
+          ],
+          "aliases": {},
+          "line": 6
+        },
+        {
+          "kind": "import",
+          "names": [
+            "logging"
+          ],
+          "aliases": {},
+          "line": 7
+        },
+        {
+          "kind": "import",
+          "names": [
+            "json"
+          ],
+          "aliases": {},
+          "line": 8
+        },
+        {
+          "kind": "from_import",
+          "module": "typing",
+          "level": 0,
+          "names": [
+            "Callable"
+          ],
+          "aliases": {},
+          "line": 9
+        },
+        {
+          "kind": "import",
+          "names": [
+            "uuid"
+          ],
+          "aliases": {},
+          "line": 10
+        },
+        {
+          "kind": "import",
+          "names": [
+            "asyncio"
+          ],
+          "aliases": {},
+          "line": 232
+        },
+        {
+          "kind": "import",
+          "names": [
+            "uvicorn"
+          ],
+          "aliases": {},
+          "line": 292
+        }
+      ],
+      "classes": [
+        {
+          "name": "RequestLoggingMiddleware",
+          "kind": "class",
+          "line_start": 20,
+          "line_end": 50,
+          "decorators": [],
+          "docstring": "Log all incoming requests with details",
+          "base_classes": [
+            "BaseHTTPMiddleware"
+          ],
+          "methods": [
+            {
+              "name": "dispatch",
+              "kind": "async_method",
+              "arguments": {
+                "positional_only": [],
+                "positional_or_keyword": [
+                  {
+                    "name": "self",
+                    "annotation": null,
+                    "line": 23
+                  },
+                  {
+                    "name": "request",
+                    "annotation": "Request",
+                    "line": 23
+                  },
+                  {
+                    "name": "call_next",
+                    "annotation": "Callable",
+                    "line": 23
+                  }
+                ],
+                "vararg": null,
+                "keyword_only": [],
+                "kwarg": null,
+                "positional_defaults": [],
+                "keyword_defaults": []
+              },
+              "return_annotation": "Response",
+              "line_start": 23,
+              "line_end": 50,
+              "decorators": [],
+              "docstring": null,
+              "nested_functions": [],
+              "nested_classes": []
+            }
+          ],
+          "nested_classes": []
+        },
+        {
+          "name": "SecurityHeadersMiddleware",
+          "kind": "class",
+          "line_start": 52,
+          "line_end": 65,
+          "decorators": [],
+          "docstring": "Add security headers to all responses",
+          "base_classes": [
+            "BaseHTTPMiddleware"
+          ],
+          "methods": [
+            {
+              "name": "dispatch",
+              "kind": "async_method",
+              "arguments": {
+                "positional_only": [],
+                "positional_or_keyword": [
+                  {
+                    "name": "self",
+                    "annotation": null,
+                    "line": 55
+                  },
+                  {
+                    "name": "request",
+                    "annotation": "Request",
+                    "line": 55
+                  },
+                  {
+                    "name": "call_next",
+                    "annotation": "Callable",
+                    "line": 55
+                  }
+                ],
+                "vararg": null,
+                "keyword_only": [],
+                "kwarg": null,
+                "positional_defaults": [],
+                "keyword_defaults": []
+              },
+              "return_annotation": "Response",
+              "line_start": 55,
+              "line_end": 65,
+              "decorators": [],
+              "docstring": null,
+              "nested_functions": [],
+              "nested_classes": []
+            }
+          ],
+          "nested_classes": []
+        },
+        {
+          "name": "RateLimitingMiddleware",
+          "kind": "class",
+          "line_start": 67,
+          "line_end": 121,
+          "decorators": [],
+          "docstring": "Simple rate limiting middleware",
+          "base_classes": [
+            "BaseHTTPMiddleware"
+          ],
+          "methods": [
+            {
+              "name": "__init__",
+              "kind": "method",
+              "arguments": {
+                "positional_only": [],
+                "positional_or_keyword": [
+                  {
+                    "name": "self",
+                    "annotation": null,
+                    "line": 70
+                  },
+                  {
+                    "name": "app",
+                    "annotation": null,
+                    "line": 70
+                  },
+                  {
+                    "name": "calls",
+                    "annotation": "int",
+                    "line": 70
+                  },
+                  {
+                    "name": "period",
+                    "annotation": "int",
+                    "line": 70
+                  }
+                ],
+                "vararg": null,
+                "keyword_only": [],
+                "kwarg": null,
+                "positional_defaults": [
+                  "100",
+                  "60"
+                ],
+                "keyword_defaults": []
+              },
+              "return_annotation": null,
+              "line_start": 70,
+              "line_end": 74,
+              "decorators": [],
+              "docstring": null,
+              "nested_functions": [],
+              "nested_classes": []
+            },
+            {
+              "name": "dispatch",
+              "kind": "async_method",
+              "arguments": {
+                "positional_only": [],
+                "positional_or_keyword": [
+                  {
+                    "name": "self",
+                    "annotation": null,
+                    "line": 76
+                  },
+                  {
+                    "name": "request",
+                    "annotation": "Request",
+                    "line": 76
+                  },
+                  {
+                    "name": "call_next",
+                    "annotation": "Callable",
+                    "line": 76
+                  }
+                ],
+                "vararg": null,
+                "keyword_only": [],
+                "kwarg": null,
+                "positional_defaults": [],
+                "keyword_defaults": []
+              },
+              "return_annotation": "Response",
+              "line_start": 76,
+              "line_end": 121,
+              "decorators": [],
+              "docstring": null,
+              "nested_functions": [],
+              "nested_classes": []
+            }
+          ],
+          "nested_classes": []
+        },
+        {
+          "name": "APIKeyMiddleware",
+          "kind": "class",
+          "line_start": 123,
+          "line_end": 161,
+          "decorators": [],
+          "docstring": "Simple API key authentication middleware",
+          "base_classes": [
+            "BaseHTTPMiddleware"
+          ],
+          "methods": [
+            {
+              "name": "__init__",
+              "kind": "method",
+              "arguments": {
+                "positional_only": [],
+                "positional_or_keyword": [
+                  {
+                    "name": "self",
+                    "annotation": null,
+                    "line": 126
+                  },
+                  {
+                    "name": "app",
+                    "annotation": null,
+                    "line": 126
+                  }
+                ],
+                "vararg": null,
+                "keyword_only": [],
+                "kwarg": null,
+                "positional_defaults": [],
+                "keyword_defaults": []
+              },
+              "return_annotation": null,
+              "line_start": 126,
+              "line_end": 136,
+              "decorators": [],
+              "docstring": null,
+              "nested_functions": [],
+              "nested_classes": []
+            },
+            {
+              "name": "dispatch",
+              "kind": "async_method",
+              "arguments": {
+                "positional_only": [],
+                "positional_or_keyword": [
+                  {
+                    "name": "self",
+                    "annotation": null,
+                    "line": 138
+                  },
+                  {
+                    "name": "request",
+                    "annotation": "Request",
+                    "line": 138
+                  },
+                  {
+                    "name": "call_next",
+                    "annotation": "Callable",
+                    "line": 138
+                  }
+                ],
+                "vararg": null,
+                "keyword_only": [],
+                "kwarg": null,
+                "positional_defaults": [],
+                "keyword_defaults": []
+              },
+              "return_annotation": "Response",
+              "line_start": 138,
+              "line_end": 161,
+              "decorators": [],
+              "docstring": null,
+              "nested_functions": [],
+              "nested_classes": []
+            }
+          ],
+          "nested_classes": []
+        },
+        {
+          "name": "ResponseTimeMiddleware",
+          "kind": "class",
+          "line_start": 163,
+          "line_end": 171,
+          "decorators": [],
+          "docstring": "Add response time header to all responses",
+          "base_classes": [
+            "BaseHTTPMiddleware"
+          ],
+          "methods": [
+            {
+              "name": "dispatch",
+              "kind": "async_method",
+              "arguments": {
+                "positional_only": [],
+                "positional_or_keyword": [
+                  {
+                    "name": "self",
+                    "annotation": null,
+                    "line": 166
+                  },
+                  {
+                    "name": "request",
+                    "annotation": "Request",
+                    "line": 166
+                  },
+                  {
+                    "name": "call_next",
+                    "annotation": "Callable",
+                    "line": 166
+                  }
+                ],
+                "vararg": null,
+                "keyword_only": [],
+                "kwarg": null,
+                "positional_defaults": [],
+                "keyword_defaults": []
+              },
+              "return_annotation": "Response",
+              "line_start": 166,
+              "line_end": 171,
+              "decorators": [],
+              "docstring": null,
+              "nested_functions": [],
+              "nested_classes": []
+            }
+          ],
+          "nested_classes": []
+        }
+      ],
+      "functions": [
+        {
+          "name": "root",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 192,
+          "line_end": 209,
+          "decorators": [
+            "app.get('/')"
+          ],
+          "docstring": null,
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "protected_endpoint",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "request",
+                "annotation": "Request",
+                "line": 212
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 212,
+          "line_end": 222,
+          "decorators": [
+            "app.get('/protected')"
+          ],
+          "docstring": "Protected endpoint requiring API key",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "public_endpoint",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 225,
+          "line_end": 227,
+          "decorators": [
+            "app.get('/public')"
+          ],
+          "docstring": "Public endpoint (no API key required)",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "slow_endpoint",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 230,
+          "line_end": 234,
+          "decorators": [
+            "app.get('/slow')"
+          ],
+          "docstring": "Endpoint with artificial delay to test response time middleware",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "create_data",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "request",
+                "annotation": "Request",
+                "line": 237
+              },
+              {
+                "name": "data",
+                "annotation": "dict",
+                "line": 237
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 237,
+          "line_end": 252,
+          "decorators": [
+            "app.post('/data')"
+          ],
+          "docstring": "POST endpoint to test different HTTP methods",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "admin_endpoint",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "request",
+                "annotation": "Request",
+                "line": 255
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 255,
+          "line_end": 269,
+          "decorators": [
+            "app.get('/admin')"
+          ],
+          "docstring": "Admin-only endpoint",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "show_headers",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "request",
+                "annotation": "Request",
+                "line": 272
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 272,
+          "line_end": 279,
+          "decorators": [
+            "app.get('/headers')"
+          ],
+          "docstring": "Show all request headers",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "large_response",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 282,
+          "line_end": 289,
+          "decorators": [
+            "app.get('/large-response')"
+          ],
+          "docstring": "Large response to test GZip compression",
+          "nested_functions": [],
+          "nested_classes": []
+        }
+      ]
+    },
+    {
+      "path": "ratelimiter/main.py",
+      "line_start": 1,
+      "line_end": 347,
+      "module_docstring": null,
+      "imports": [
+        {
+          "kind": "from_import",
+          "module": "fastapi",
+          "level": 0,
+          "names": [
+            "FastAPI",
+            "HTTPException",
+            "Request",
+            "Depends"
+          ],
+          "aliases": {},
+          "line": 1
+        },
+        {
+          "kind": "from_import",
+          "module": "fastapi.responses",
+          "level": 0,
+          "names": [
+            "JSONResponse"
+          ],
+          "aliases": {},
+          "line": 2
+        },
+        {
+          "kind": "import",
+          "names": [
+            "time"
+          ],
+          "aliases": {},
+          "line": 3
+        },
+        {
+          "kind": "import",
+          "names": [
+            "asyncio"
+          ],
+          "aliases": {},
+          "line": 4
+        },
+        {
+          "kind": "from_import",
+          "module": "typing",
+          "level": 0,
+          "names": [
+            "Dict",
+            "List",
+            "Optional"
+          ],
+          "aliases": {},
+          "line": 5
+        },
+        {
+          "kind": "from_import",
+          "module": "dataclasses",
+          "level": 0,
+          "names": [
+            "dataclass",
+            "field"
+          ],
+          "aliases": {},
+          "line": 6
+        },
+        {
+          "kind": "from_import",
+          "module": "enum",
+          "level": 0,
+          "names": [
+            "Enum"
+          ],
+          "aliases": {},
+          "line": 7
+        },
+        {
+          "kind": "import",
+          "names": [
+            "logging"
+          ],
+          "aliases": {},
+          "line": 8
+        },
+        {
+          "kind": "import",
+          "names": [
+            "uvicorn"
+          ],
+          "aliases": {},
+          "line": 346
+        }
+      ],
+      "classes": [
+        {
+          "name": "RateLimitType",
+          "kind": "class",
+          "line_start": 16,
+          "line_end": 20,
+          "decorators": [],
+          "docstring": null,
+          "base_classes": [
+            "str",
+            "Enum"
+          ],
+          "methods": [],
+          "nested_classes": []
+        },
+        {
+          "name": "RateLimitConfig",
+          "kind": "class",
+          "line_start": 23,
+          "line_end": 26,
+          "decorators": [
+            "dataclass"
+          ],
+          "docstring": null,
+          "base_classes": [],
+          "methods": [],
+          "nested_classes": []
+        },
+        {
+          "name": "ClientRecord",
+          "kind": "class",
+          "line_start": 29,
+          "line_end": 32,
+          "decorators": [
+            "dataclass"
+          ],
+          "docstring": null,
+          "base_classes": [],
+          "methods": [],
+          "nested_classes": []
+        },
+        {
+          "name": "AdvancedRateLimiter",
+          "kind": "class",
+          "line_start": 34,
+          "line_end": 120,
+          "decorators": [],
+          "docstring": "Advanced rate limiter with multiple strategies",
+          "base_classes": [],
+          "methods": [
+            {
+              "name": "__init__",
+              "kind": "method",
+              "arguments": {
+                "positional_only": [],
+                "positional_or_keyword": [
+                  {
+                    "name": "self",
+                    "annotation": null,
+                    "line": 37
+                  }
+                ],
+                "vararg": null,
+                "keyword_only": [],
+                "kwarg": null,
+                "positional_defaults": [],
+                "keyword_defaults": []
+              },
+              "return_annotation": null,
+              "line_start": 37,
+              "line_end": 44,
+              "decorators": [],
+              "docstring": null,
+              "nested_functions": [],
+              "nested_classes": []
+            },
+            {
+              "name": "_cleanup_old_requests",
+              "kind": "method",
+              "arguments": {
+                "positional_only": [],
+                "positional_or_keyword": [
+                  {
+                    "name": "self",
+                    "annotation": null,
+                    "line": 46
+                  },
+                  {
+                    "name": "client_id",
+                    "annotation": "str",
+                    "line": 46
+                  },
+                  {
+                    "name": "config",
+                    "annotation": "RateLimitConfig",
+                    "line": 46
+                  }
+                ],
+                "vararg": null,
+                "keyword_only": [],
+                "kwarg": null,
+                "positional_defaults": [],
+                "keyword_defaults": []
+              },
+              "return_annotation": null,
+              "line_start": 46,
+              "line_end": 58,
+              "decorators": [],
+              "docstring": "Remove old requests outside the time window",
+              "nested_functions": [],
+              "nested_classes": []
+            },
+            {
+              "name": "_check_burst_limit",
+              "kind": "method",
+              "arguments": {
+                "positional_only": [],
+                "positional_or_keyword": [
+                  {
+                    "name": "self",
+                    "annotation": null,
+                    "line": 60
+                  },
+                  {
+                    "name": "client_id",
+                    "annotation": "str",
+                    "line": 60
+                  },
+                  {
+                    "name": "config",
+                    "annotation": "RateLimitConfig",
+                    "line": 60
+                  }
+                ],
+                "vararg": null,
+                "keyword_only": [],
+                "kwarg": null,
+                "positional_defaults": [],
+                "keyword_defaults": []
+              },
+              "return_annotation": "bool",
+              "line_start": 60,
+              "line_end": 74,
+              "decorators": [],
+              "docstring": "Check burst limit (requests in last 1 second)",
+              "nested_functions": [],
+              "nested_classes": []
+            },
+            {
+              "name": "is_allowed",
+              "kind": "method",
+              "arguments": {
+                "positional_only": [],
+                "positional_or_keyword": [
+                  {
+                    "name": "self",
+                    "annotation": null,
+                    "line": 76
+                  },
+                  {
+                    "name": "client_id",
+                    "annotation": "str",
+                    "line": 76
+                  },
+                  {
+                    "name": "limit_type",
+                    "annotation": "str",
+                    "line": 76
+                  }
+                ],
+                "vararg": null,
+                "keyword_only": [],
+                "kwarg": null,
+                "positional_defaults": [
+                  "'default'"
+                ],
+                "keyword_defaults": []
+              },
+              "return_annotation": "tuple[bool, dict]",
+              "line_start": 76,
+              "line_end": 120,
+              "decorators": [],
+              "docstring": "Check if request is allowed",
+              "nested_functions": [],
+              "nested_classes": []
+            }
+          ],
+          "nested_classes": []
+        },
+        {
+          "name": "SlidingWindowRateLimiter",
+          "kind": "class",
+          "line_start": 165,
+          "line_end": 189,
+          "decorators": [],
+          "docstring": null,
+          "base_classes": [],
+          "methods": [
+            {
+              "name": "__init__",
+              "kind": "method",
+              "arguments": {
+                "positional_only": [],
+                "positional_or_keyword": [
+                  {
+                    "name": "self",
+                    "annotation": null,
+                    "line": 166
+                  },
+                  {
+                    "name": "max_requests",
+                    "annotation": "int",
+                    "line": 166
+                  },
+                  {
+                    "name": "window_seconds",
+                    "annotation": "int",
+                    "line": 166
+                  }
+                ],
+                "vararg": null,
+                "keyword_only": [],
+                "kwarg": null,
+                "positional_defaults": [],
+                "keyword_defaults": []
+              },
+              "return_annotation": null,
+              "line_start": 166,
+              "line_end": 169,
+              "decorators": [],
+              "docstring": null,
+              "nested_functions": [],
+              "nested_classes": []
+            },
+            {
+              "name": "is_allowed",
+              "kind": "method",
+              "arguments": {
+                "positional_only": [],
+                "positional_or_keyword": [
+                  {
+                    "name": "self",
+                    "annotation": null,
+                    "line": 171
+                  },
+                  {
+                    "name": "client_id",
+                    "annotation": "str",
+                    "line": 171
+                  }
+                ],
+                "vararg": null,
+                "keyword_only": [],
+                "kwarg": null,
+                "positional_defaults": [],
+                "keyword_defaults": []
+              },
+              "return_annotation": "bool",
+              "line_start": 171,
+              "line_end": 189,
+              "decorators": [],
+              "docstring": null,
+              "nested_functions": [],
+              "nested_classes": []
+            }
+          ],
+          "nested_classes": []
+        }
+      ],
+      "functions": [
+        {
+          "name": "rate_limit",
+          "kind": "function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "limit_type",
+                "annotation": "str",
+                "line": 126
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [
+              "'default'"
+            ],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 126,
+          "line_end": 148,
+          "decorators": [],
+          "docstring": null,
+          "nested_functions": [
+            {
+              "name": "dependency",
+              "kind": "nested_function",
+              "arguments": {
+                "positional_only": [],
+                "positional_or_keyword": [
+                  {
+                    "name": "request",
+                    "annotation": "Request",
+                    "line": 127
+                  }
+                ],
+                "vararg": null,
+                "keyword_only": [],
+                "kwarg": null,
+                "positional_defaults": [],
+                "keyword_defaults": []
+              },
+              "return_annotation": null,
+              "line_start": 127,
+              "line_end": 146,
+              "decorators": [],
+              "docstring": null,
+              "nested_functions": [],
+              "nested_classes": []
+            }
+          ],
+          "nested_classes": []
+        },
+        {
+          "name": "add_rate_limit_headers",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "request",
+                "annotation": "Request",
+                "line": 152
+              },
+              {
+                "name": "call_next",
+                "annotation": null,
+                "line": 152
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 152,
+          "line_end": 162,
+          "decorators": [
+            "app.middleware('http')"
+          ],
+          "docstring": null,
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "root",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 196,
+          "line_end": 213,
+          "decorators": [
+            "app.get('/')"
+          ],
+          "docstring": null,
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "normal_endpoint",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "rate_info",
+                "annotation": null,
+                "line": 216
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [
+              "Depends(rate_limit('default'))"
+            ],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 216,
+          "line_end": 222,
+          "decorators": [
+            "app.get('/normal')"
+          ],
+          "docstring": "Endpoint with default rate limiting (60 requests per minute)",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "strict_endpoint",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "rate_info",
+                "annotation": null,
+                "line": 225
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [
+              "Depends(rate_limit('strict'))"
+            ],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 225,
+          "line_end": 231,
+          "decorators": [
+            "app.get('/strict')"
+          ],
+          "docstring": "Endpoint with strict rate limiting (10 requests per minute)",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "burst_endpoint",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "rate_info",
+                "annotation": null,
+                "line": 234
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [
+              "Depends(rate_limit('burst'))"
+            ],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 234,
+          "line_end": 240,
+          "decorators": [
+            "app.get('/burst')"
+          ],
+          "docstring": "Endpoint with burst rate limiting (100/min, 20/sec burst)",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "api_data_endpoint",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "rate_info",
+                "annotation": null,
+                "line": 243
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [
+              "Depends(rate_limit('api'))"
+            ],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 243,
+          "line_end": 250,
+          "decorators": [
+            "app.get('/api/data')"
+          ],
+          "docstring": "API endpoint with hourly rate limiting (1000 requests per hour)",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "sliding_window_endpoint",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "request",
+                "annotation": "Request",
+                "line": 253
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 253,
+          "line_end": 268,
+          "decorators": [
+            "app.get('/sliding')"
+          ],
+          "docstring": "Endpoint with sliding window rate limiting",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "unlimited_endpoint",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 271,
+          "line_end": 277,
+          "decorators": [
+            "app.get('/unlimited')"
+          ],
+          "docstring": "Endpoint without rate limiting",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "rate_limit_status",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "request",
+                "annotation": "Request",
+                "line": 280
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 280,
+          "line_end": 319,
+          "decorators": [
+            "app.get('/status')"
+          ],
+          "docstring": "Get current rate limit status for the client",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "test_burst_endpoint",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "rate_info",
+                "annotation": null,
+                "line": 322
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [
+              "Depends(rate_limit('burst'))"
+            ],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 322,
+          "line_end": 329,
+          "decorators": [
+            "app.post('/test-burst')"
+          ],
+          "docstring": "POST endpoint for testing burst limits",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "heavy_processing",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "rate_info",
+                "annotation": null,
+                "line": 333
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [
+              "Depends(rate_limit('strict'))"
+            ],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 333,
+          "line_end": 343,
+          "decorators": [
+            "app.get('/heavy')"
+          ],
+          "docstring": "Endpoint that simulates heavy processing (rate limited)",
+          "nested_functions": [],
+          "nested_classes": []
+        }
+      ]
+    },
+    {
+      "path": "Rest_API_FastAPI.py",
+      "line_start": 1,
+      "line_end": 151,
+      "module_docstring": "Basic REST API example with FastAPI\nDemonstrates simple CRUD operations without database",
+      "imports": [
+        {
+          "kind": "from_import",
+          "module": "fastapi",
+          "level": 0,
+          "names": [
+            "FastAPI",
+            "HTTPException"
+          ],
+          "aliases": {},
+          "line": 6
+        },
+        {
+          "kind": "from_import",
+          "module": "pydantic",
+          "level": 0,
+          "names": [
+            "BaseModel"
+          ],
+          "aliases": {},
+          "line": 7
+        },
+        {
+          "kind": "from_import",
+          "module": "typing",
+          "level": 0,
+          "names": [
+            "List",
+            "Optional"
+          ],
+          "aliases": {},
+          "line": 8
+        },
+        {
+          "kind": "from_import",
+          "module": "datetime",
+          "level": 0,
+          "names": [
+            "datetime"
+          ],
+          "aliases": {},
+          "line": 9
+        },
+        {
+          "kind": "import",
+          "names": [
+            "uuid"
+          ],
+          "aliases": {},
+          "line": 10
+        },
+        {
+          "kind": "import",
+          "names": [
+            "uvicorn"
+          ],
+          "aliases": {},
+          "line": 150
+        }
+      ],
+      "classes": [
+        {
+          "name": "Task",
+          "kind": "class",
+          "line_start": 15,
+          "line_end": 21,
+          "decorators": [],
+          "docstring": null,
+          "base_classes": [
+            "BaseModel"
+          ],
+          "methods": [],
+          "nested_classes": []
+        },
+        {
+          "name": "TaskCreate",
+          "kind": "class",
+          "line_start": 23,
+          "line_end": 25,
+          "decorators": [],
+          "docstring": null,
+          "base_classes": [
+            "BaseModel"
+          ],
+          "methods": [],
+          "nested_classes": []
+        },
+        {
+          "name": "TaskUpdate",
+          "kind": "class",
+          "line_start": 27,
+          "line_end": 30,
+          "decorators": [],
+          "docstring": null,
+          "base_classes": [
+            "BaseModel"
+          ],
+          "methods": [],
+          "nested_classes": []
+        }
+      ],
+      "functions": [
+        {
+          "name": "find_task",
+          "kind": "function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "task_id",
+                "annotation": "str",
+                "line": 36
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": "Task",
+          "line_start": 36,
+          "line_end": 40,
+          "decorators": [],
+          "docstring": null,
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "root",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 44,
+          "line_end": 52,
+          "decorators": [
+            "app.get('/', tags=['Root'])"
+          ],
+          "docstring": null,
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "get_all_tasks",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 55,
+          "line_end": 57,
+          "decorators": [
+            "app.get('/tasks', response_model=List[Task], tags=['Tasks'])"
+          ],
+          "docstring": "Get all tasks",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "get_task",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "task_id",
+                "annotation": "str",
+                "line": 60
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 60,
+          "line_end": 62,
+          "decorators": [
+            "app.get('/tasks/{task_id}', response_model=Task, tags=['Tasks'])"
+          ],
+          "docstring": "Get a specific task by ID",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "create_task",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "task",
+                "annotation": "TaskCreate",
+                "line": 65
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 65,
+          "line_end": 75,
+          "decorators": [
+            "app.post('/tasks', response_model=Task, tags=['Tasks'])"
+          ],
+          "docstring": "Create a new task",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "update_task",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "task_id",
+                "annotation": "str",
+                "line": 78
+              },
+              {
+                "name": "task_update",
+                "annotation": "TaskUpdate",
+                "line": 78
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 78,
+          "line_end": 90,
+          "decorators": [
+            "app.put('/tasks/{task_id}', response_model=Task, tags=['Tasks'])"
+          ],
+          "docstring": "Update an existing task",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "delete_task",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "task_id",
+                "annotation": "str",
+                "line": 93
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 93,
+          "line_end": 97,
+          "decorators": [
+            "app.delete('/tasks/{task_id}', tags=['Tasks'])"
+          ],
+          "docstring": "Delete a task",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "get_tasks_by_status",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "completed",
+                "annotation": "bool",
+                "line": 100
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 100,
+          "line_end": 102,
+          "decorators": [
+            "app.get('/tasks/status/{completed}', response_model=List[Task], tags=['Tasks'])"
+          ],
+          "docstring": "Get tasks by completion status",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "seed_tasks",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 106,
+          "line_end": 126,
+          "decorators": [
+            "app.post('/tasks/seed', tags=['Utility'])"
+          ],
+          "docstring": "Create sample tasks for testing",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "clear_all_tasks",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 129,
+          "line_end": 133,
+          "decorators": [
+            "app.delete('/tasks', tags=['Utility'])"
+          ],
+          "docstring": "Delete all tasks",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "get_stats",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 136,
+          "line_end": 147,
+          "decorators": [
+            "app.get('/stats', tags=['Utility'])"
+          ],
+          "docstring": "Get task statistics",
+          "nested_functions": [],
+          "nested_classes": []
+        }
+      ]
+    },
+    {
+      "path": "Restapi_mysql.py",
+      "line_start": 1,
+      "line_end": 374,
+      "module_docstring": "REST API with MySQL database integration\nDemonstrates FastAPI with MySQL using SQLAlchemy",
+      "imports": [
+        {
+          "kind": "from_import",
+          "module": "fastapi",
+          "level": 0,
+          "names": [
+            "FastAPI",
+            "HTTPException",
+            "Depends"
+          ],
+          "aliases": {},
+          "line": 6
+        },
+        {
+          "kind": "from_import",
+          "module": "sqlalchemy",
+          "level": 0,
+          "names": [
+            "create_engine",
+            "Column",
+            "Integer",
+            "String",
+            "Float",
+            "Boolean",
+            "DateTime"
+          ],
+          "aliases": {},
+          "line": 7
+        },
+        {
+          "kind": "from_import",
+          "module": "sqlalchemy.ext.declarative",
+          "level": 0,
+          "names": [
+            "declarative_base"
+          ],
+          "aliases": {},
+          "line": 8
+        },
+        {
+          "kind": "from_import",
+          "module": "sqlalchemy.orm",
+          "level": 0,
+          "names": [
+            "sessionmaker",
+            "Session"
+          ],
+          "aliases": {},
+          "line": 9
+        },
+        {
+          "kind": "from_import",
+          "module": "pydantic",
+          "level": 0,
+          "names": [
+            "BaseModel"
+          ],
+          "aliases": {},
+          "line": 10
+        },
+        {
+          "kind": "from_import",
+          "module": "datetime",
+          "level": 0,
+          "names": [
+            "datetime"
+          ],
+          "aliases": {},
+          "line": 11
+        },
+        {
+          "kind": "from_import",
+          "module": "typing",
+          "level": 0,
+          "names": [
+            "List",
+            "Optional"
+          ],
+          "aliases": {},
+          "line": 12
+        },
+        {
+          "kind": "import",
+          "names": [
+            "os"
+          ],
+          "aliases": {},
+          "line": 13
+        },
+        {
+          "kind": "import",
+          "names": [
+            "uvicorn"
+          ],
+          "aliases": {},
+          "line": 373
+        }
+      ],
+      "classes": [
+        {
+          "name": "Product",
+          "kind": "class",
+          "line_start": 25,
+          "line_end": 36,
+          "decorators": [],
+          "docstring": null,
+          "base_classes": [
+            "Base"
+          ],
+          "methods": [],
+          "nested_classes": []
+        },
+        {
+          "name": "Order",
+          "kind": "class",
+          "line_start": 38,
+          "line_end": 48,
+          "decorators": [],
+          "docstring": null,
+          "base_classes": [
+            "Base"
+          ],
+          "methods": [],
+          "nested_classes": []
+        },
+        {
+          "name": "ProductBase",
+          "kind": "class",
+          "line_start": 54,
+          "line_end": 60,
+          "decorators": [],
+          "docstring": null,
+          "base_classes": [
+            "BaseModel"
+          ],
+          "methods": [],
+          "nested_classes": []
+        },
+        {
+          "name": "ProductCreate",
+          "kind": "class",
+          "line_start": 62,
+          "line_end": 63,
+          "decorators": [],
+          "docstring": null,
+          "base_classes": [
+            "ProductBase"
+          ],
+          "methods": [],
+          "nested_classes": []
+        },
+        {
+          "name": "ProductUpdate",
+          "kind": "class",
+          "line_start": 65,
+          "line_end": 71,
+          "decorators": [],
+          "docstring": null,
+          "base_classes": [
+            "BaseModel"
+          ],
+          "methods": [],
+          "nested_classes": []
+        },
+        {
+          "name": "ProductResponse",
+          "kind": "class",
+          "line_start": 73,
+          "line_end": 79,
+          "decorators": [],
+          "docstring": null,
+          "base_classes": [
+            "ProductBase"
+          ],
+          "methods": [],
+          "nested_classes": [
+            {
+              "name": "Config",
+              "kind": "class",
+              "line_start": 78,
+              "line_end": 79,
+              "decorators": [],
+              "docstring": null,
+              "base_classes": [],
+              "methods": [],
+              "nested_classes": []
+            }
+          ]
+        },
+        {
+          "name": "OrderCreate",
+          "kind": "class",
+          "line_start": 81,
+          "line_end": 85,
+          "decorators": [],
+          "docstring": null,
+          "base_classes": [
+            "BaseModel"
+          ],
+          "methods": [],
+          "nested_classes": []
+        },
+        {
+          "name": "OrderResponse",
+          "kind": "class",
+          "line_start": 87,
+          "line_end": 98,
+          "decorators": [],
+          "docstring": null,
+          "base_classes": [
+            "BaseModel"
+          ],
+          "methods": [],
+          "nested_classes": [
+            {
+              "name": "Config",
+              "kind": "class",
+              "line_start": 97,
+              "line_end": 98,
+              "decorators": [],
+              "docstring": null,
+              "base_classes": [],
+              "methods": [],
+              "nested_classes": []
+            }
+          ]
+        }
+      ],
+      "functions": [
+        {
+          "name": "get_db",
+          "kind": "function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 104,
+          "line_end": 109,
+          "decorators": [],
+          "docstring": null,
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "create_product",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "product",
+                "annotation": "ProductCreate",
+                "line": 113
+              },
+              {
+                "name": "db",
+                "annotation": "Session",
+                "line": 113
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [
+              "Depends(get_db)"
+            ],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 113,
+          "line_end": 119,
+          "decorators": [
+            "app.post('/products/', response_model=ProductResponse, tags=['Products'])"
+          ],
+          "docstring": "Create a new product",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "get_products",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "skip",
+                "annotation": "int",
+                "line": 123
+              },
+              {
+                "name": "limit",
+                "annotation": "int",
+                "line": 124
+              },
+              {
+                "name": "category",
+                "annotation": "Optional[str]",
+                "line": 125
+              },
+              {
+                "name": "active_only",
+                "annotation": "bool",
+                "line": 126
+              },
+              {
+                "name": "db",
+                "annotation": "Session",
+                "line": 127
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [
+              "0",
+              "100",
+              "None",
+              "True",
+              "Depends(get_db)"
+            ],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 122,
+          "line_end": 139,
+          "decorators": [
+            "app.get('/products/', response_model=List[ProductResponse], tags=['Products'])"
+          ],
+          "docstring": "Get all products with optional filtering",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "get_product",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "product_id",
+                "annotation": "int",
+                "line": 142
+              },
+              {
+                "name": "db",
+                "annotation": "Session",
+                "line": 142
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [
+              "Depends(get_db)"
+            ],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 142,
+          "line_end": 147,
+          "decorators": [
+            "app.get('/products/{product_id}', response_model=ProductResponse, tags=['Products'])"
+          ],
+          "docstring": "Get a specific product",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "update_product",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "product_id",
+                "annotation": "int",
+                "line": 151
+              },
+              {
+                "name": "product_update",
+                "annotation": "ProductUpdate",
+                "line": 152
+              },
+              {
+                "name": "db",
+                "annotation": "Session",
+                "line": 153
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [
+              "Depends(get_db)"
+            ],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 150,
+          "line_end": 167,
+          "decorators": [
+            "app.put('/products/{product_id}', response_model=ProductResponse, tags=['Products'])"
+          ],
+          "docstring": "Update a product",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "delete_product",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "product_id",
+                "annotation": "int",
+                "line": 170
+              },
+              {
+                "name": "db",
+                "annotation": "Session",
+                "line": 170
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [
+              "Depends(get_db)"
+            ],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 170,
+          "line_end": 178,
+          "decorators": [
+            "app.delete('/products/{product_id}', tags=['Products'])"
+          ],
+          "docstring": "Delete a product",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "create_order",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "order",
+                "annotation": "OrderCreate",
+                "line": 182
+              },
+              {
+                "name": "db",
+                "annotation": "Session",
+                "line": 182
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [
+              "Depends(get_db)"
+            ],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 182,
+          "line_end": 218,
+          "decorators": [
+            "app.post('/orders/', response_model=OrderResponse, tags=['Orders'])"
+          ],
+          "docstring": "Create a new order",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "get_orders",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "skip",
+                "annotation": "int",
+                "line": 222
+              },
+              {
+                "name": "limit",
+                "annotation": "int",
+                "line": 223
+              },
+              {
+                "name": "status",
+                "annotation": "Optional[str]",
+                "line": 224
+              },
+              {
+                "name": "db",
+                "annotation": "Session",
+                "line": 225
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [
+              "0",
+              "100",
+              "None",
+              "Depends(get_db)"
+            ],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 221,
+          "line_end": 234,
+          "decorators": [
+            "app.get('/orders/', response_model=List[OrderResponse], tags=['Orders'])"
+          ],
+          "docstring": "Get all orders",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "get_order",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "order_id",
+                "annotation": "int",
+                "line": 237
+              },
+              {
+                "name": "db",
+                "annotation": "Session",
+                "line": 237
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [
+              "Depends(get_db)"
+            ],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 237,
+          "line_end": 242,
+          "decorators": [
+            "app.get('/orders/{order_id}', response_model=OrderResponse, tags=['Orders'])"
+          ],
+          "docstring": "Get a specific order",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "update_order_status",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "order_id",
+                "annotation": "int",
+                "line": 246
+              },
+              {
+                "name": "status",
+                "annotation": "str",
+                "line": 247
+              },
+              {
+                "name": "db",
+                "annotation": "Session",
+                "line": 248
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [
+              "Depends(get_db)"
+            ],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 245,
+          "line_end": 271,
+          "decorators": [
+            "app.put('/orders/{order_id}/status', tags=['Orders'])"
+          ],
+          "docstring": "Update order status",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "product_analytics",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "db",
+                "annotation": "Session",
+                "line": 275
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [
+              "Depends(get_db)"
+            ],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 275,
+          "line_end": 290,
+          "decorators": [
+            "app.get('/analytics/products', tags=['Analytics'])"
+          ],
+          "docstring": "Get product analytics",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "order_analytics",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "db",
+                "annotation": "Session",
+                "line": 293
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [
+              "Depends(get_db)"
+            ],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 293,
+          "line_end": 308,
+          "decorators": [
+            "app.get('/analytics/orders', tags=['Analytics'])"
+          ],
+          "docstring": "Get order analytics",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "seed_database",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "db",
+                "annotation": "Session",
+                "line": 312
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [
+              "Depends(get_db)"
+            ],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 312,
+          "line_end": 356,
+          "decorators": [
+            "app.post('/seed', tags=['Utility'])"
+          ],
+          "docstring": "Seed database with sample data",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "root",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 359,
+          "line_end": 370,
+          "decorators": [
+            "app.get('/', tags=['Root'])"
+          ],
+          "docstring": null,
+          "nested_functions": [],
+          "nested_classes": []
+        }
+      ]
+    },
+    {
+      "path": "test_api.py",
+      "line_start": 1,
+      "line_end": 0,
+      "module_docstring": null,
+      "imports": [],
+      "classes": [],
+      "functions": []
+    },
+    {
+      "path": "test_Rest_API_with_pytest.py",
+      "line_start": 1,
+      "line_end": 400,
+      "module_docstring": "Pytest-based testing for FastAPI applications\nDemonstrates comprehensive testing strategies",
+      "imports": [
+        {
+          "kind": "import",
+          "names": [
+            "pytest"
+          ],
+          "aliases": {},
+          "line": 6
+        },
+        {
+          "kind": "from_import",
+          "module": "fastapi.testclient",
+          "level": 0,
+          "names": [
+            "TestClient"
+          ],
+          "aliases": {},
+          "line": 7
+        },
+        {
+          "kind": "from_import",
+          "module": "unittest.mock",
+          "level": 0,
+          "names": [
+            "patch",
+            "MagicMock"
+          ],
+          "aliases": {},
+          "line": 8
+        },
+        {
+          "kind": "import",
+          "names": [
+            "json"
+          ],
+          "aliases": {},
+          "line": 9
+        },
+        {
+          "kind": "from_import",
+          "module": "datetime",
+          "level": 0,
+          "names": [
+            "datetime"
+          ],
+          "aliases": {},
+          "line": 10
+        },
+        {
+          "kind": "from_import",
+          "module": "Rest_API_FastAPI",
+          "level": 0,
+          "names": [
+            "app",
+            "tasks_db",
+            "Task"
+          ],
+          "aliases": {},
+          "line": 13
+        }
+      ],
+      "classes": [
+        {
+          "name": "TestBasicEndpoints",
+          "kind": "class",
+          "line_start": 44,
+          "line_end": 65,
+          "decorators": [],
+          "docstring": null,
+          "base_classes": [],
+          "methods": [
+            {
+              "name": "test_read_root",
+              "kind": "method",
+              "arguments": {
+                "positional_only": [],
+                "positional_or_keyword": [
+                  {
+                    "name": "self",
+                    "annotation": null,
+                    "line": 46
+                  }
+                ],
+                "vararg": null,
+                "keyword_only": [],
+                "kwarg": null,
+                "positional_defaults": [],
+                "keyword_defaults": []
+              },
+              "return_annotation": null,
+              "line_start": 46,
+              "line_end": 53,
+              "decorators": [],
+              "docstring": "Test the root endpoint",
+              "nested_functions": [],
+              "nested_classes": []
+            },
+            {
+              "name": "test_get_empty_tasks",
+              "kind": "method",
+              "arguments": {
+                "positional_only": [],
+                "positional_or_keyword": [
+                  {
+                    "name": "self",
+                    "annotation": null,
+                    "line": 55
+                  }
+                ],
+                "vararg": null,
+                "keyword_only": [],
+                "kwarg": null,
+                "positional_defaults": [],
+                "keyword_defaults": []
+              },
+              "return_annotation": null,
+              "line_start": 55,
+              "line_end": 59,
+              "decorators": [],
+              "docstring": "Test getting tasks when database is empty",
+              "nested_functions": [],
+              "nested_classes": []
+            },
+            {
+              "name": "test_get_nonexistent_task",
+              "kind": "method",
+              "arguments": {
+                "positional_only": [],
+                "positional_or_keyword": [
+                  {
+                    "name": "self",
+                    "annotation": null,
+                    "line": 61
+                  }
+                ],
+                "vararg": null,
+                "keyword_only": [],
+                "kwarg": null,
+                "positional_defaults": [],
+                "keyword_defaults": []
+              },
+              "return_annotation": null,
+              "line_start": 61,
+              "line_end": 65,
+              "decorators": [],
+              "docstring": "Test getting a task that doesn't exist",
+              "nested_functions": [],
+              "nested_classes": []
+            }
+          ],
+          "nested_classes": []
+        },
+        {
+          "name": "TestCRUDOperations",
+          "kind": "class",
+          "line_start": 68,
+          "line_end": 164,
+          "decorators": [],
+          "docstring": null,
+          "base_classes": [],
+          "methods": [
+            {
+              "name": "test_create_task",
+              "kind": "method",
+              "arguments": {
+                "positional_only": [],
+                "positional_or_keyword": [
+                  {
+                    "name": "self",
+                    "annotation": null,
+                    "line": 70
+                  },
+                  {
+                    "name": "sample_task",
+                    "annotation": null,
+                    "line": 70
+                  }
+                ],
+                "vararg": null,
+                "keyword_only": [],
+                "kwarg": null,
+                "positional_defaults": [],
+                "keyword_defaults": []
+              },
+              "return_annotation": null,
+              "line_start": 70,
+              "line_end": 80,
+              "decorators": [],
+              "docstring": "Test creating a new task",
+              "nested_functions": [],
+              "nested_classes": []
+            },
+            {
+              "name": "test_create_task_minimal",
+              "kind": "method",
+              "arguments": {
+                "positional_only": [],
+                "positional_or_keyword": [
+                  {
+                    "name": "self",
+                    "annotation": null,
+                    "line": 82
+                  }
+                ],
+                "vararg": null,
+                "keyword_only": [],
+                "kwarg": null,
+                "positional_defaults": [],
+                "keyword_defaults": []
+              },
+              "return_annotation": null,
+              "line_start": 82,
+              "line_end": 90,
+              "decorators": [],
+              "docstring": "Test creating a task with minimal data",
+              "nested_functions": [],
+              "nested_classes": []
+            },
+            {
+              "name": "test_get_created_task",
+              "kind": "method",
+              "arguments": {
+                "positional_only": [],
+                "positional_or_keyword": [
+                  {
+                    "name": "self",
+                    "annotation": null,
+                    "line": 92
+                  },
+                  {
+                    "name": "sample_task",
+                    "annotation": null,
+                    "line": 92
+                  }
+                ],
+                "vararg": null,
+                "keyword_only": [],
+                "kwarg": null,
+                "positional_defaults": [],
+                "keyword_defaults": []
+              },
+              "return_annotation": null,
+              "line_start": 92,
+              "line_end": 105,
+              "decorators": [],
+              "docstring": "Test retrieving a created task",
+              "nested_functions": [],
+              "nested_classes": []
+            },
+            {
+              "name": "test_update_task",
+              "kind": "method",
+              "arguments": {
+                "positional_only": [],
+                "positional_or_keyword": [
+                  {
+                    "name": "self",
+                    "annotation": null,
+                    "line": 107
+                  },
+                  {
+                    "name": "sample_task",
+                    "annotation": null,
+                    "line": 107
+                  },
+                  {
+                    "name": "sample_task_update",
+                    "annotation": null,
+                    "line": 107
+                  }
+                ],
+                "vararg": null,
+                "keyword_only": [],
+                "kwarg": null,
+                "positional_defaults": [],
+                "keyword_defaults": []
+              },
+              "return_annotation": null,
+              "line_start": 107,
+              "line_end": 122,
+              "decorators": [],
+              "docstring": "Test updating an existing task",
+              "nested_functions": [],
+              "nested_classes": []
+            },
+            {
+              "name": "test_partial_update_task",
+              "kind": "method",
+              "arguments": {
+                "positional_only": [],
+                "positional_or_keyword": [
+                  {
+                    "name": "self",
+                    "annotation": null,
+                    "line": 124
+                  },
+                  {
+                    "name": "sample_task",
+                    "annotation": null,
+                    "line": 124
+                  }
+                ],
+                "vararg": null,
+                "keyword_only": [],
+                "kwarg": null,
+                "positional_defaults": [],
+                "keyword_defaults": []
+              },
+              "return_annotation": null,
+              "line_start": 124,
+              "line_end": 138,
+              "decorators": [],
+              "docstring": "Test partial update of a task",
+              "nested_functions": [],
+              "nested_classes": []
+            },
+            {
+              "name": "test_delete_task",
+              "kind": "method",
+              "arguments": {
+                "positional_only": [],
+                "positional_or_keyword": [
+                  {
+                    "name": "self",
+                    "annotation": null,
+                    "line": 140
+                  },
+                  {
+                    "name": "sample_task",
+                    "annotation": null,
+                    "line": 140
+                  }
+                ],
+                "vararg": null,
+                "keyword_only": [],
+                "kwarg": null,
+                "positional_defaults": [],
+                "keyword_defaults": []
+              },
+              "return_annotation": null,
+              "line_start": 140,
+              "line_end": 154,
+              "decorators": [],
+              "docstring": "Test deleting a task",
+              "nested_functions": [],
+              "nested_classes": []
+            },
+            {
+              "name": "test_update_nonexistent_task",
+              "kind": "method",
+              "arguments": {
+                "positional_only": [],
+                "positional_or_keyword": [
+                  {
+                    "name": "self",
+                    "annotation": null,
+                    "line": 156
+                  },
+                  {
+                    "name": "sample_task_update",
+                    "annotation": null,
+                    "line": 156
+                  }
+                ],
+                "vararg": null,
+                "keyword_only": [],
+                "kwarg": null,
+                "positional_defaults": [],
+                "keyword_defaults": []
+              },
+              "return_annotation": null,
+              "line_start": 156,
+              "line_end": 159,
+              "decorators": [],
+              "docstring": "Test updating a task that doesn't exist",
+              "nested_functions": [],
+              "nested_classes": []
+            },
+            {
+              "name": "test_delete_nonexistent_task",
+              "kind": "method",
+              "arguments": {
+                "positional_only": [],
+                "positional_or_keyword": [
+                  {
+                    "name": "self",
+                    "annotation": null,
+                    "line": 161
+                  }
+                ],
+                "vararg": null,
+                "keyword_only": [],
+                "kwarg": null,
+                "positional_defaults": [],
+                "keyword_defaults": []
+              },
+              "return_annotation": null,
+              "line_start": 161,
+              "line_end": 164,
+              "decorators": [],
+              "docstring": "Test deleting a task that doesn't exist",
+              "nested_functions": [],
+              "nested_classes": []
+            }
+          ],
+          "nested_classes": []
+        },
+        {
+          "name": "TestFiltering",
+          "kind": "class",
+          "line_start": 167,
+          "line_end": 195,
+          "decorators": [],
+          "docstring": null,
+          "base_classes": [],
+          "methods": [
+            {
+              "name": "test_get_tasks_by_completed_status",
+              "kind": "method",
+              "arguments": {
+                "positional_only": [],
+                "positional_or_keyword": [
+                  {
+                    "name": "self",
+                    "annotation": null,
+                    "line": 169
+                  }
+                ],
+                "vararg": null,
+                "keyword_only": [],
+                "kwarg": null,
+                "positional_defaults": [],
+                "keyword_defaults": []
+              },
+              "return_annotation": null,
+              "line_start": 169,
+              "line_end": 195,
+              "decorators": [],
+              "docstring": "Test filtering tasks by completion status",
+              "nested_functions": [],
+              "nested_classes": []
+            }
+          ],
+          "nested_classes": []
+        },
+        {
+          "name": "TestUtilityEndpoints",
+          "kind": "class",
+          "line_start": 198,
+          "line_end": 262,
+          "decorators": [],
+          "docstring": null,
+          "base_classes": [],
+          "methods": [
+            {
+              "name": "test_seed_tasks",
+              "kind": "method",
+              "arguments": {
+                "positional_only": [],
+                "positional_or_keyword": [
+                  {
+                    "name": "self",
+                    "annotation": null,
+                    "line": 200
+                  }
+                ],
+                "vararg": null,
+                "keyword_only": [],
+                "kwarg": null,
+                "positional_defaults": [],
+                "keyword_defaults": []
+              },
+              "return_annotation": null,
+              "line_start": 200,
+              "line_end": 212,
+              "decorators": [],
+              "docstring": "Test seeding sample tasks",
+              "nested_functions": [],
+              "nested_classes": []
+            },
+            {
+              "name": "test_clear_all_tasks",
+              "kind": "method",
+              "arguments": {
+                "positional_only": [],
+                "positional_or_keyword": [
+                  {
+                    "name": "self",
+                    "annotation": null,
+                    "line": 214
+                  }
+                ],
+                "vararg": null,
+                "keyword_only": [],
+                "kwarg": null,
+                "positional_defaults": [],
+                "keyword_defaults": []
+              },
+              "return_annotation": null,
+              "line_start": 214,
+              "line_end": 230,
+              "decorators": [],
+              "docstring": "Test clearing all tasks",
+              "nested_functions": [],
+              "nested_classes": []
+            },
+            {
+              "name": "test_get_stats_empty",
+              "kind": "method",
+              "arguments": {
+                "positional_only": [],
+                "positional_or_keyword": [
+                  {
+                    "name": "self",
+                    "annotation": null,
+                    "line": 232
+                  }
+                ],
+                "vararg": null,
+                "keyword_only": [],
+                "kwarg": null,
+                "positional_defaults": [],
+                "keyword_defaults": []
+              },
+              "return_annotation": null,
+              "line_start": 232,
+              "line_end": 241,
+              "decorators": [],
+              "docstring": "Test getting stats when no tasks exist",
+              "nested_functions": [],
+              "nested_classes": []
+            },
+            {
+              "name": "test_get_stats_with_tasks",
+              "kind": "method",
+              "arguments": {
+                "positional_only": [],
+                "positional_or_keyword": [
+                  {
+                    "name": "self",
+                    "annotation": null,
+                    "line": 243
+                  }
+                ],
+                "vararg": null,
+                "keyword_only": [],
+                "kwarg": null,
+                "positional_defaults": [],
+                "keyword_defaults": []
+              },
+              "return_annotation": null,
+              "line_start": 243,
+              "line_end": 262,
+              "decorators": [],
+              "docstring": "Test getting stats with tasks",
+              "nested_functions": [],
+              "nested_classes": []
+            }
+          ],
+          "nested_classes": []
+        },
+        {
+          "name": "TestValidation",
+          "kind": "class",
+          "line_start": 265,
+          "line_end": 287,
+          "decorators": [],
+          "docstring": null,
+          "base_classes": [],
+          "methods": [
+            {
+              "name": "test_create_task_without_title",
+              "kind": "method",
+              "arguments": {
+                "positional_only": [],
+                "positional_or_keyword": [
+                  {
+                    "name": "self",
+                    "annotation": null,
+                    "line": 267
+                  }
+                ],
+                "vararg": null,
+                "keyword_only": [],
+                "kwarg": null,
+                "positional_defaults": [],
+                "keyword_defaults": []
+              },
+              "return_annotation": null,
+              "line_start": 267,
+              "line_end": 271,
+              "decorators": [],
+              "docstring": "Test creating a task without required title",
+              "nested_functions": [],
+              "nested_classes": []
+            },
+            {
+              "name": "test_create_task_with_empty_title",
+              "kind": "method",
+              "arguments": {
+                "positional_only": [],
+                "positional_or_keyword": [
+                  {
+                    "name": "self",
+                    "annotation": null,
+                    "line": 273
+                  }
+                ],
+                "vararg": null,
+                "keyword_only": [],
+                "kwarg": null,
+                "positional_defaults": [],
+                "keyword_defaults": []
+              },
+              "return_annotation": null,
+              "line_start": 273,
+              "line_end": 276,
+              "decorators": [],
+              "docstring": "Test creating a task with empty title",
+              "nested_functions": [],
+              "nested_classes": []
+            },
+            {
+              "name": "test_invalid_json_format",
+              "kind": "method",
+              "arguments": {
+                "positional_only": [],
+                "positional_or_keyword": [
+                  {
+                    "name": "self",
+                    "annotation": null,
+                    "line": 280
+                  }
+                ],
+                "vararg": null,
+                "keyword_only": [],
+                "kwarg": null,
+                "positional_defaults": [],
+                "keyword_defaults": []
+              },
+              "return_annotation": null,
+              "line_start": 280,
+              "line_end": 287,
+              "decorators": [],
+              "docstring": "Test sending invalid JSON",
+              "nested_functions": [],
+              "nested_classes": []
+            }
+          ],
+          "nested_classes": []
+        },
+        {
+          "name": "TestErrorHandling",
+          "kind": "class",
+          "line_start": 290,
+          "line_end": 300,
+          "decorators": [],
+          "docstring": null,
+          "base_classes": [],
+          "methods": [
+            {
+              "name": "test_method_not_allowed",
+              "kind": "method",
+              "arguments": {
+                "positional_only": [],
+                "positional_or_keyword": [
+                  {
+                    "name": "self",
+                    "annotation": null,
+                    "line": 292
+                  }
+                ],
+                "vararg": null,
+                "keyword_only": [],
+                "kwarg": null,
+                "positional_defaults": [],
+                "keyword_defaults": []
+              },
+              "return_annotation": null,
+              "line_start": 292,
+              "line_end": 295,
+              "decorators": [],
+              "docstring": "Test method not allowed",
+              "nested_functions": [],
+              "nested_classes": []
+            },
+            {
+              "name": "test_invalid_endpoint",
+              "kind": "method",
+              "arguments": {
+                "positional_only": [],
+                "positional_or_keyword": [
+                  {
+                    "name": "self",
+                    "annotation": null,
+                    "line": 297
+                  }
+                ],
+                "vararg": null,
+                "keyword_only": [],
+                "kwarg": null,
+                "positional_defaults": [],
+                "keyword_defaults": []
+              },
+              "return_annotation": null,
+              "line_start": 297,
+              "line_end": 300,
+              "decorators": [],
+              "docstring": "Test accessing invalid endpoint",
+              "nested_functions": [],
+              "nested_classes": []
+            }
+          ],
+          "nested_classes": []
+        },
+        {
+          "name": "TestPerformance",
+          "kind": "class",
+          "line_start": 303,
+          "line_end": 320,
+          "decorators": [],
+          "docstring": null,
+          "base_classes": [],
+          "methods": [
+            {
+              "name": "test_create_many_tasks",
+              "kind": "method",
+              "arguments": {
+                "positional_only": [],
+                "positional_or_keyword": [
+                  {
+                    "name": "self",
+                    "annotation": null,
+                    "line": 306
+                  }
+                ],
+                "vararg": null,
+                "keyword_only": [],
+                "kwarg": null,
+                "positional_defaults": [],
+                "keyword_defaults": []
+              },
+              "return_annotation": null,
+              "line_start": 306,
+              "line_end": 320,
+              "decorators": [
+                "pytest.mark.slow"
+              ],
+              "docstring": "Test creating many tasks (performance test)",
+              "nested_functions": [],
+              "nested_classes": []
+            }
+          ],
+          "nested_classes": []
+        },
+        {
+          "name": "TestIntegration",
+          "kind": "class",
+          "line_start": 323,
+          "line_end": 356,
+          "decorators": [],
+          "docstring": null,
+          "base_classes": [],
+          "methods": [
+            {
+              "name": "test_full_task_lifecycle",
+              "kind": "method",
+              "arguments": {
+                "positional_only": [],
+                "positional_or_keyword": [
+                  {
+                    "name": "self",
+                    "annotation": null,
+                    "line": 325
+                  }
+                ],
+                "vararg": null,
+                "keyword_only": [],
+                "kwarg": null,
+                "positional_defaults": [],
+                "keyword_defaults": []
+              },
+              "return_annotation": null,
+              "line_start": 325,
+              "line_end": 356,
+              "decorators": [],
+              "docstring": "Test complete task lifecycle",
+              "nested_functions": [],
+              "nested_classes": []
+            }
+          ],
+          "nested_classes": []
+        },
+        {
+          "name": "TestParameterized",
+          "kind": "class",
+          "line_start": 359,
+          "line_end": 388,
+          "decorators": [],
+          "docstring": null,
+          "base_classes": [],
+          "methods": [
+            {
+              "name": "test_task_completion_status",
+              "kind": "method",
+              "arguments": {
+                "positional_only": [],
+                "positional_or_keyword": [
+                  {
+                    "name": "self",
+                    "annotation": null,
+                    "line": 362
+                  },
+                  {
+                    "name": "completed",
+                    "annotation": null,
+                    "line": 362
+                  }
+                ],
+                "vararg": null,
+                "keyword_only": [],
+                "kwarg": null,
+                "positional_defaults": [],
+                "keyword_defaults": []
+              },
+              "return_annotation": null,
+              "line_start": 362,
+              "line_end": 373,
+              "decorators": [
+                "pytest.mark.parametrize('completed', [True, False])"
+              ],
+              "docstring": "Test tasks with different completion statuses",
+              "nested_functions": [],
+              "nested_classes": []
+            },
+            {
+              "name": "test_task_with_different_content",
+              "kind": "method",
+              "arguments": {
+                "positional_only": [],
+                "positional_or_keyword": [
+                  {
+                    "name": "self",
+                    "annotation": null,
+                    "line": 380
+                  },
+                  {
+                    "name": "title",
+                    "annotation": null,
+                    "line": 380
+                  },
+                  {
+                    "name": "description",
+                    "annotation": null,
+                    "line": 380
+                  }
+                ],
+                "vararg": null,
+                "keyword_only": [],
+                "kwarg": null,
+                "positional_defaults": [],
+                "keyword_defaults": []
+              },
+              "return_annotation": null,
+              "line_start": 380,
+              "line_end": 388,
+              "decorators": [
+                "pytest.mark.parametrize('title,description', [('Short', 'Short description'), ('Very Long Task Title That Contains Many Words', 'Very long description that contains many words and provides detailed information about the task'), ('Title with Special Characters: !@#$%', 'Description with special chars: <>?[]{}')])"
+              ],
+              "docstring": "Test tasks with different content lengths and characters",
+              "nested_functions": [],
+              "nested_classes": []
+            }
+          ],
+          "nested_classes": []
+        }
+      ],
+      "functions": [
+        {
+          "name": "sample_task",
+          "kind": "function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 20,
+          "line_end": 25,
+          "decorators": [
+            "pytest.fixture"
+          ],
+          "docstring": "Sample task for testing",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "sample_task_update",
+          "kind": "function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 28,
+          "line_end": 34,
+          "decorators": [
+            "pytest.fixture"
+          ],
+          "docstring": "Sample task update data",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "clear_tasks",
+          "kind": "function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 37,
+          "line_end": 41,
+          "decorators": [
+            "pytest.fixture(autouse=True)"
+          ],
+          "docstring": "Clear tasks before each test",
+          "nested_functions": [],
+          "nested_classes": []
+        }
+      ]
+    },
+    {
+      "path": "use_cases_examples.py",
+      "line_start": 1,
+      "line_end": 52,
+      "module_docstring": null,
+      "imports": [
+        {
+          "kind": "from_import",
+          "module": "fastapi",
+          "level": 0,
+          "names": [
+            "FastAPI"
+          ],
+          "aliases": {},
+          "line": 4
+        },
+        {
+          "kind": "from_import",
+          "module": "pydantic",
+          "level": 0,
+          "names": [
+            "BaseModel"
+          ],
+          "aliases": {},
+          "line": 5
+        },
+        {
+          "kind": "from_import",
+          "module": "typing",
+          "level": 0,
+          "names": [
+            "List",
+            "Optional"
+          ],
+          "aliases": {},
+          "line": 6
+        }
+      ],
+      "classes": [
+        {
+          "name": "Product",
+          "kind": "class",
+          "line_start": 10,
+          "line_end": 16,
+          "decorators": [],
+          "docstring": null,
+          "base_classes": [
+            "BaseModel"
+          ],
+          "methods": [],
+          "nested_classes": []
+        }
+      ],
+      "functions": [
+        {
+          "name": "get_products",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "category",
+                "annotation": "Optional[str]",
+                "line": 20
+              },
+              {
+                "name": "min_price",
+                "annotation": "float",
+                "line": 20
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [
+              "None",
+              "0"
+            ],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 20,
+          "line_end": 22,
+          "decorators": [
+            "app.get('/products')"
+          ],
+          "docstring": "Get products with filtering - used by online stores",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "create_order",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "order_items",
+                "annotation": "List[int]",
+                "line": 25
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 25,
+          "line_end": 27,
+          "decorators": [
+            "app.post('/orders')"
+          ],
+          "docstring": "Process customer orders - payment integration",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "predict_house_price",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "features",
+                "annotation": "dict",
+                "line": 31
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 31,
+          "line_end": 34,
+          "decorators": [
+            "app.post('/predict')"
+          ],
+          "docstring": "ML model serving - real estate price prediction",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "collect_sensor_data",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "device_id",
+                "annotation": "str",
+                "line": 38
+              },
+              {
+                "name": "temperature",
+                "annotation": "float",
+                "line": 38
+              },
+              {
+                "name": "humidity",
+                "annotation": "float",
+                "line": 38
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 38,
+          "line_end": 40,
+          "decorators": [
+            "app.post('/sensor-data')"
+          ],
+          "docstring": "Collect data from IoT devices - smart home systems",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "get_stock_price",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "symbol",
+                "annotation": "str",
+                "line": 44
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 44,
+          "line_end": 46,
+          "decorators": [
+            "app.get('/stock-price/{symbol}')"
+          ],
+          "docstring": "Real-time stock data - trading platforms",
+          "nested_functions": [],
+          "nested_classes": []
+        },
+        {
+          "name": "get_patient_records",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "patient_id",
+                "annotation": "int",
+                "line": 50
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [],
+            "keyword_defaults": []
+          },
+          "return_annotation": null,
+          "line_start": 50,
+          "line_end": 52,
+          "decorators": [
+            "app.get('/patients/{patient_id}/records')"
+          ],
+          "docstring": "Electronic Health Records - hospital systems",
+          "nested_functions": [],
+          "nested_classes": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "repository": "sample_repository",
+  "root": "C:\\Users\\bpasam\\Documents\\LLM engineering track\\documentation-knowledge-extraction\\tests\\fixtures\\sample_repository",
+  "ignored_directories": [
+    ".git",
+    ".venv",
+    "__pycache__",
+    "build",
+    "dist",
+    "env",
+    "node_modules",
+    "venv",
+    "virtualenv"
+  ],
+  "file_count": 1,
+  "files": [
+    {
+      "path": "service.py",
+      "line_start": 1,
+      "line_end": 31,
+      "module_docstring": "Illustrative account service module.",
+      "imports": [
+        {
+          "kind": "import",
+          "names": [
+            "json"
+          ],
+          "aliases": {},
+          "line": 3
+        },
+        {
+          "kind": "from_import",
+          "module": "collections",
+          "level": 0,
+          "names": [
+            "defaultdict"
+          ],
+          "aliases": {
+            "bucket_map": "defaultdict"
+          },
+          "line": 4
+        }
+      ],
+      "classes": [
+        {
+          "name": "AccountService",
+          "kind": "class",
+          "line_start": 7,
+          "line_end": 26,
+          "decorators": [],
+          "docstring": "Provide account operations.",
+          "base_classes": [],
+          "methods": [
+            {
+              "name": "get_balance",
+              "kind": "method",
+              "arguments": {
+                "positional_only": [],
+                "positional_or_keyword": [
+                  {
+                    "name": "self",
+                    "annotation": null,
+                    "line": 10
+                  },
+                  {
+                    "name": "account_id",
+                    "annotation": "str",
+                    "line": 10
+                  }
+                ],
+                "vararg": null,
+                "keyword_only": [],
+                "kwarg": null,
+                "positional_defaults": [],
+                "keyword_defaults": []
+              },
+              "return_annotation": "int | None",
+              "line_start": 10,
+              "line_end": 26,
+              "decorators": [],
+              "docstring": "Return an account balance when present.",
+              "nested_functions": [
+                {
+                  "name": "format_balance",
+                  "kind": "nested_function",
+                  "arguments": {
+                    "positional_only": [],
+                    "positional_or_keyword": [
+                      {
+                        "name": "value",
+                        "annotation": "int",
+                        "line": 12
+                      }
+                    ],
+                    "vararg": null,
+                    "keyword_only": [],
+                    "kwarg": null,
+                    "positional_defaults": [],
+                    "keyword_defaults": []
+                  },
+                  "return_annotation": "str",
+                  "line_start": 12,
+                  "line_end": 13,
+                  "decorators": [],
+                  "docstring": null,
+                  "nested_functions": [],
+                  "nested_classes": []
+                },
+                {
+                  "name": "nested_lookup",
+                  "kind": "nested_function",
+                  "arguments": {
+                    "positional_only": [],
+                    "positional_or_keyword": [
+                      {
+                        "name": "value",
+                        "annotation": "str",
+                        "line": 16
+                      }
+                    ],
+                    "vararg": null,
+                    "keyword_only": [],
+                    "kwarg": null,
+                    "positional_defaults": [],
+                    "keyword_defaults": []
+                  },
+                  "return_annotation": "str",
+                  "line_start": 16,
+                  "line_end": 17,
+                  "decorators": [],
+                  "docstring": null,
+                  "nested_functions": [],
+                  "nested_classes": []
+                }
+              ],
+              "nested_classes": [
+                {
+                  "name": "LocalPolicy",
+                  "kind": "class",
+                  "line_start": 19,
+                  "line_end": 23,
+                  "decorators": [],
+                  "docstring": "Document a nested policy type.",
+                  "base_classes": [],
+                  "methods": [
+                    {
+                      "name": "permits",
+                      "kind": "method",
+                      "arguments": {
+                        "positional_only": [],
+                        "positional_or_keyword": [
+                          {
+                            "name": "self",
+                            "annotation": null,
+                            "line": 22
+                          },
+                          {
+                            "name": "enabled",
+                            "annotation": "bool",
+                            "line": 22
+                          }
+                        ],
+                        "vararg": null,
+                        "keyword_only": [],
+                        "kwarg": null,
+                        "positional_defaults": [
+                          "True"
+                        ],
+                        "keyword_defaults": []
+                      },
+                      "return_annotation": "bool",
+                      "line_start": 22,
+                      "line_end": 23,
+                      "decorators": [],
+                      "docstring": null,
+                      "nested_functions": [],
+                      "nested_classes": []
+                    }
+                  ],
+                  "nested_classes": []
+                }
+              ]
+            }
+          ],
+          "nested_classes": []
+        }
+      ],
+      "functions": [
+        {
+          "name": "load_service",
+          "kind": "async_function",
+          "arguments": {
+            "positional_only": [],
+            "positional_or_keyword": [
+              {
+                "name": "name",
+                "annotation": "str",
+                "line": 29
+              }
+            ],
+            "vararg": null,
+            "keyword_only": [],
+            "kwarg": null,
+            "positional_defaults": [
+              "'default'"
+            ],
+            "keyword_defaults": []
+          },
+          "return_annotation": "AccountService",
+          "line_start": 29,
+          "line_end": 31,
+          "decorators": [],
+          "docstring": "Load the illustrative service.",
+          "nested_functions": [],
+          "nested_classes": []
+        }
+      ]
+    }
+  ]
+}
